@@ -104,7 +104,7 @@
         for(var n=deck;n!==d.body;n=n.parentElement){
           Array.prototype.forEach.call(n.parentElement.children,function(s){if(s!==n&&!s.inert){s.inert=true;fora.push(s)}});
         }
-        $('.sair',deck).focus();
+        ($('.bt',deck)||$('.deck-meio button',deck)||$('.sair',deck)).focus();
       }else{
         ['role','aria-modal','aria-label'].forEach(function(a){deck.removeAttribute(a)});
         fora.forEach(function(s){s.inert=false});
