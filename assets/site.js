@@ -48,7 +48,8 @@
 
   /* Cards para experimentar */
   $$('.deck').forEach(function(deck){
-    var cards=$$('.qa>div',deck).map(function(x){return {f:$('dt',x).textContent,b:$('dd',x).textContent}});
+    function le(c){return $$('.qa>div',c).map(function(x){return {f:$('dt',x).textContent,b:$('dd',x).textContent}})}
+    var cards=le(deck),dica=deck.dataset.dica||'Tente responder de memória antes de conferir.';
     var meio=$('.deck-meio',deck),conta=$('.conta',deck),barra=$('.barra i',deck);
     var N=cards.length,total=deck.dataset.total,i=0,fase='p',volta=null,fora=[];
 
@@ -63,7 +64,7 @@
         b.type='button';
         b.innerHTML=ic('eye')+'Mostrar resposta';
         b.addEventListener('click',vira);
-        cx.append(el('span','selo','PERGUNTA'),alvo,el('p','dica','Tente responder de memória antes de conferir.'),b);
+        cx.append(el('span','selo','PERGUNTA'),alvo,el('p','dica',dica),b);
       }else if(fase==='r'){
         alvo=el('p','resp'+(cards[i].b.length>110?' longa':''),cards[i].b);
         var ns=el('div','notas');
@@ -120,6 +121,25 @@
       else if(fase==='r'&&/^[123]$/.test(e.key))passa();
       else if(fase==='p'&&(e.key===' '||e.key==='Enter')&&!e.target.closest('button')){e.preventDefault();vira()}
     });
+    /* Trocar de matéria (página inicial): lê os 10 cards da página da matéria */
+    var sel=$('.escolha select',deck);
+    if(sel){
+      var pedido=0;
+      var troca=function(){
+        var op=sel.options[sel.selectedIndex],url='/materias/'+sel.value+'/',meu=++pedido;
+        fetch(url).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+          if(meu!==pedido)return;
+          var o=$('.deck',new DOMParser().parseFromString(t,'text/html')),c=o?le(o):[];
+          if(!c.length)throw 0;
+          cards=c;N=c.length;total=o.dataset.total;i=0;fase='p';
+          $('.escolha .nm',deck).textContent=$('.estudo-nome',deck).textContent=op.textContent;
+          $('.escolha .mi use',deck).setAttribute('href','/assets/icones.svg#'+op.dataset.ic);
+          pinta(false);
+        }).catch(function(){if(meu===pedido)location.href=url});
+      };
+      sel.addEventListener('change',troca);
+      if(!sel.options[sel.selectedIndex].defaultSelected)troca();
+    }
     pinta(false);
   });
 

@@ -1,16 +1,18 @@
-"""Gera as páginas de matérias e artigos, o sitemap, o robots.txt e o llms.txt.
+"""Gera a página inicial, as de matérias e artigos, o sitemap, o robots.txt e o llms.txt.
 
     python _ferramentas/gerar.py
 
 Entrada: materias.py (nomes e textos), artigos.py e amostra.json (total de cards e os 10
 cards fixos de cada matéria). Regra do projeto: só esses 10 cards por matéria vão a público,
 e nenhuma página mostra nomes ou quantidade de tópicos e subtópicos.
+O gerador só regrava arquivos: página que sair de materias.py ou artigos.py deve ser apagada à mão.
 """
-import json, re, shutil
+import json, re, sys, unicodedata
 from html import escape
 from pathlib import Path
 from materias import MATERIAS, GRUPOS
 from artigos import ARTIGOS, DATA, DATA_ISO
+import inicio as pag_inicio
 
 RAIZ = Path(__file__).resolve().parent.parent
 SITE = "https://revisou.com"
@@ -21,6 +23,7 @@ CORES = ["", "az", "vd", "lj", "rs", "vm"]
 
 ic = lambda n, c="": f'<svg{f" class={chr(34)}{c}{chr(34)}" if c else ""} aria-hidden="true"><use href="/assets/icones.svg#{n}"/></svg>'
 num = lambda n: f"{n:,}".replace(",", ".")
+ordem = lambda t: unicodedata.normalize("NFD", t).encode("ascii", "ignore").lower()
 limpa = lambda h: re.sub(r"<[^>]+>", "", h)
 ld = lambda *o: "".join('<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", **x}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n" for x in o)
 
@@ -75,7 +78,7 @@ def cartao(m, h, cor=None):
     return f'<a class="mat" href="/materias/{m["slug"]}/"><span class="ico {m["cor"] if cor is None else cor}">{ic(m["ic"])}</span>{ic("arrow-right", "seta")}<{h}>{escape(m["nome"])}</{h}><p>{num(m["total"])} cards</p></a>'
 
 
-def pagina(caminho, titulo, desc, ativo, corpo, dados_ld=(), extra="", indexar=True, tipo="website"):
+def pagina(caminho, titulo, desc, ativo, corpo, dados_ld=(), extra="", indexar=True, tipo="website", estilo=""):
     url = SITE + caminho
     html = f'''<!doctype html>
 <html lang="pt-BR">
@@ -101,7 +104,7 @@ def pagina(caminho, titulo, desc, ativo, corpo, dados_ld=(), extra="", indexar=T
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/topo.css">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css">{estilo}
 <script>document.documentElement.className='js'</script>
 {ld(*dados_ld)}</head>
 <body>
@@ -121,6 +124,14 @@ def pagina(caminho, titulo, desc, ativo, corpo, dados_ld=(), extra="", indexar=T
     arq.write_text(html, encoding="utf-8", newline="\n")
 
 
+def inicio():
+    org = {"@type": "Organization", "@id": SITE + "/#revisou", "name": "Revisou", "url": SITE + "/", "logo": SITE + "/uploads/Rev_S.png", "sameAs": ["https://www.instagram.com/revisou.concursos/", PLAY, IOS]}
+    site = {"@type": "WebSite", "name": "Revisou", "url": SITE + "/", "inLanguage": "pt-BR", "publisher": {"@id": SITE + "/#revisou"}}
+    app = {"@type": "MobileApplication", "name": "Revisou", "operatingSystem": "Android, iOS", "applicationCategory": "EducationalApplication", "inLanguage": "pt-BR", "url": SITE + "/", "installUrl": [PLAY, IOS], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "description": f"Aplicativo gratuito de flashcards para concursos públicos: {MAIS_DE} cards prontos em {N} matérias, Revisão Inteligente e 5 jogos.", "publisher": {"@id": SITE + "/#revisou"}}
+    pagina("/", "Revisou: flashcards grátis para concursos públicos", f"App gratuito com {MAIS_DE} flashcards em {N} matérias de concursos. Experimente 10 agora, sem cadastro, e revise no momento certo.", "", pag_inicio.corpo(sys.modules[__name__]), [org, site, app],
+           estilo='\n<link rel="stylesheet" href="/assets/inicio.css">', extra='<script src="/assets/inicio.js" defer></script>\n')
+
+
 def materias():
     itens = "".join(f'<li data-g="{m["g"]}" data-n="{escape(m["busca"])}">{cartao(m, "h2")}</li>' for m in mats)
     bts = "".join(f'<button type="button" data-g="{k}" aria-pressed="{"true" if k == "todas" else "false"}">{t}</button>' for k, t in GRUPOS)
@@ -128,7 +139,7 @@ def materias():
     corpo = f'''<section class="abre"><div class="wrap">{trilha(*cam)}<h1>Flashcards para concursos em <b>{N} matérias</b></h1><p class="sub">Escolha uma matéria e experimente 10 cards sem cadastro.</p>
 <label class="busca">{ic("search")}<span class="sr">Busque uma matéria</span><input id="busca" type="search" placeholder="Busque uma matéria" autocomplete="off"><kbd aria-hidden="true">/</kbd></label></div></section>
 <section class="lista"><div class="wrap"><div class="filtros" role="group" aria-label="Filtrar por área">{bts}</div><p class="sr" id="resultado" aria-live="polite"></p><ul class="grade">{itens}</ul><p class="vazio" hidden>Nenhuma matéria com esse nome. Tente outra palavra.</p></div></section>
-{faixa("Todas as matérias estão no app", f"Baixe o Revisou e estude com {MAIS_DE} flashcards prontos.", "materias")}'''
+{faixa("Todas as matérias estão no app", f"Baixe grátis o Revisou e estude com {MAIS_DE} flashcards prontos.", "materias")}'''
     pagina("/materias/", f"Flashcards para concursos em {N} matérias | Revisou", f"{MAIS_DE.capitalize()} flashcards prontos em {N} matérias de concursos públicos. Escolha uma matéria e experimente 10 cards sem cadastro.", "materias", corpo,
            [ld_trilha(*cam), {"@type": "CollectionPage", "name": f"Flashcards para concursos em {N} matérias", "url": SITE + "/materias/", "inLanguage": "pt-BR", "mainEntity": {"@type": "ItemList", "numberOfItems": N, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": m["nome"], "url": f'{SITE}/materias/{m["slug"]}/'} for i, m in enumerate(mats)]}}])
 
@@ -142,6 +153,7 @@ def materia(m):
     i = grupo.index(m)
     outras = [grupo[(i + k) % len(grupo)] for k in range(1, 5)]
     faq = [("Preciso me cadastrar para experimentar os cards?", f"Não. Você pode responder a 10 cards de {nome} aqui mesmo, sem criar uma conta. Para continuar a revisão, baixe o app Revisou."),
+           ("O Revisou é gratuito?", f"Sim. No app, você pode revisar todas as {N} matérias e jogar sem pagar."),
            ("Como funciona a Revisão Inteligente?", "Depois de cada card, você marca “Errei”, “Difícil” ou “Acertei”. O app usa essa resposta para decidir quando o card volta: o que você erra aparece mais cedo, e o que acerta, mais tarde."),
            (f"Quantos cards de {nome} há no app?", f"São {tot} cards, pela contagem de {MES}. No total, o Revisou tem {MAIS_DE} cards em {N} matérias."),
            ("O Revisou está disponível para Android e iPhone?", "Sim. O app está no Google Play, para Android, e na App Store, para iPhone.")]
@@ -154,12 +166,12 @@ def materia(m):
 <div class="bloco"><span class="ico">{ic("gamepad-2")}</span><h3>Jogos com os seus cards</h3><p>Use os mesmos cards nos 5 jogos do Revisou. Você pode jogar contra o relógio ou desafiar um amigo.</p></div></div></div></section>
 <section class="sec cinza"><div class="wrap faq"><div><h2>Perguntas frequentes</h2><a class="vai" href="/suporte.html">Falar com o suporte{ic("arrow-right")}</a></div><div class="sanfona">{san}</div></div></section>
 <section class="sec"><div class="wrap"><div class="cab"><h2>Outras matérias</h2><a class="vai" href="/materias/">Explorar matérias{ic("arrow-right")}</a></div><ul class="quatro">{"".join(f"<li>{cartao(o, 'h3')}</li>" for o in outras)}</ul></div></section>
-{faixa("Revise melhor. Lembre por mais tempo.", f"{MAIS_DE.capitalize()} flashcards em {N} matérias para concursos.", m["slug"])}'''
+{faixa("Revise melhor. Lembre por mais tempo.", f"{MAIS_DE.capitalize()} flashcards em {N} matérias para concursos, em um app 100% gratuito.", m["slug"])}'''
     quiz = {"@type": "Quiz", "name": f"10 flashcards de {nome}", "about": {"@type": "Thing", "name": nome}, "educationalLevel": "Concurso público", "inLanguage": "pt-BR", "url": SITE + cam[-1][1], "publisher": {"@id": SITE + "/#revisou"},
             "hasPart": [{"@type": "Question", "eduQuestionType": "Flashcard", "text": f, "acceptedAnswer": {"@type": "Answer", "text": b}} for f, b in m["cards"]]}
-    pagina(cam[-1][1], f"Flashcards de {nome} para concursos | Revisou", f"{tot} flashcards de {nome} prontos no app Revisou. Experimente 10 cards agora, sem cadastro, e veja como estudar a matéria para concursos.", "materias", corpo,
+    pagina(cam[-1][1], f"Flashcards de {nome} para concursos | Revisou", f"{tot} flashcards de {nome} prontos no app gratuito Revisou. Experimente 10 cards agora, sem cadastro, e veja como estudar a matéria para concursos.", "materias", corpo,
            [ld_trilha(*cam), quiz, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": p, "acceptedAnswer": {"@type": "Answer", "text": r}} for p, r in faq]}],
-           extra=f'<div class="fixo"><a href="/baixar.html">Baixar app{ic("arrow-right")}</a></div>\n')
+           extra=f'<div class="fixo"><a href="/baixar.html">Baixar app grátis{ic("arrow-right")}</a></div>\n')
 
 
 def ld_artigo(titulo, desc, cam):
@@ -175,7 +187,7 @@ def artigo(a):
     ind = "".join(f'<a href="#{i}"{" aria-current=true" if k == 0 else ""}>{t}</a>' for k, (i, t, _) in enumerate(a["secoes"]))
     corpo = f'''<section class="abre"><div class="wrap">{trilha(*cam)}<h1>{a["titulo"]}</h1><p class="data">{ic("calendar-days")}Atualizado em {DATA}</p><div class="resumo"><span class="ico">{ic("lightbulb")}</span><p><b>Em resumo</b> · {a["resumo"]}</p></div></div></section>
 <div class="wrap artigo"><nav class="indice" aria-label="Neste artigo"><p>{ic("list")}Neste artigo</p>{ind}</nav><article class="prosa">{prosa}</article></div>
-{faixa("Revise melhor. Lembre por mais tempo.", "Baixe o Revisou e pratique com flashcards prontos para concursos.", a["slug"])}'''
+{faixa("Revise melhor. Lembre por mais tempo.", "Baixe grátis o Revisou e pratique com flashcards prontos para concursos.", a["slug"])}'''
     pagina(cam[-1][1], f'{limpa(a["titulo"])} | Revisou', a["desc"], "artigos", corpo, [ld_trilha(*cam), ld_artigo(limpa(a["titulo"]), a["desc"], cam[-1][1])], tipo="article")
 
 
@@ -195,7 +207,7 @@ def comparativo():
 <p class="fontes"><span>Para consultar</span><a href="/">Site do Revisou{ic("arrow-right")}</a>{fora("Manual do Anki", "https://docs.ankiweb.net/")}{fora("AnkiWeb", "https://ankiweb.net/")}</p></div></section>
 <section class="sec cinza"><div class="wrap dois"><div class="bloco"><span class="ico">{ic("book-open-check")}</span><h2>Escolha o <span class="deg">Revisou</span> se...</h2>{lis("Você prefere abrir o app e começar a revisar.", "Você procura material voltado para concursos.", "Você gosta de alternar revisão e jogos.")}</div>
 <div class="bloco"><span class="ico">{ic("square-pen")}</span><h2>Escolha o <span class="deg">Anki</span> se...</h2>{lis("Você quer transformar suas anotações em cards.", "Você quer personalizar o formato das perguntas.", "Você gosta de ajustar os intervalos de revisão.")}</div></div></section>
-{faixa("Experimente o Revisou", "Baixe o app, escolha uma matéria e comece a revisar.", "revisou-ou-anki")}'''
+{faixa("Experimente o Revisou", "Baixe o app gratuito, escolha uma matéria e comece a revisar.", "revisou-ou-anki")}'''
     pagina(cam[-1][1], f"{tit} | Revisou", desc, "artigos", corpo, [ld_trilha(*cam), ld_artigo(tit, desc, cam[-1][1])], tipo="article")
     return {"slug": "revisou-ou-anki", "titulo": tit, "desc": desc, "icone": "scale", "cor": "rs"}
 
@@ -205,13 +217,13 @@ def artigos(lista):
     it = "".join(f'<li><a class="mat" href="/artigos/{a["slug"]}/"><span class="ico {a["cor"]}">{ic(a["icone"])}</span>{ic("arrow-right", "seta")}<h2>{limpa(a["titulo"])}</h2><p>{a["desc"]}</p></a></li>' for a in lista)
     corpo = f'''<section class="abre"><div class="wrap">{trilha(*cam)}<h1>Artigos para <b>estudar melhor</b></h1><p class="sub">Guias curtos sobre revisão, memória e flashcards para concursos.</p></div></section>
 <div class="wrap"><ul class="arts">{it}</ul></div>
-{faixa("Revise melhor. Lembre por mais tempo.", "Baixe o Revisou e pratique com flashcards prontos para concursos.", "artigos")}'''
+{faixa("Revise melhor. Lembre por mais tempo.", "Baixe grátis o Revisou e pratique com flashcards prontos para concursos.", "artigos")}'''
     pagina("/artigos/", "Artigos sobre revisão e flashcards para concursos | Revisou", "Guias curtos sobre como revisar para concurso, usar flashcards e lembrar o que você estudou.", "artigos", corpo, [ld_trilha(*cam)])
 
 
 def nao_achou():
     pagina("/404.html", "Página não encontrada | Revisou", "Esta página não existe ou mudou de endereço.", "", f'''<section class="abre"><div class="wrap"><h1>Não encontramos <b>esta página</b></h1><p class="sub">O endereço pode ter mudado. Escolha uma matéria ou volte ao início.</p><p class="sub"><a class="vai" href="/materias/">Ver as matérias{ic("arrow-right")}</a></p></div></section>
-{faixa("Revise melhor. Lembre por mais tempo.", "Baixe o Revisou e pratique com flashcards prontos para concursos.", "404")}''', indexar=False)
+{faixa("Revise melhor. Lembre por mais tempo.", "Baixe grátis o Revisou e pratique com flashcards prontos para concursos.", "404")}''', indexar=False)
 
 
 def apoio(lista):
@@ -222,11 +234,12 @@ def apoio(lista):
     grava("robots.txt", f"# Buscadores e assistentes de IA são bem-vindos.\nUser-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     grava("llms.txt", f"""# Revisou
 
-> Aplicativo brasileiro de flashcards para concursos públicos, para Android e iPhone. Tem {MAIS_DE} cards prontos em {N} matérias, revisão espaçada (Revisão Inteligente) e 5 jogos com os mesmos cards.
+> Aplicativo brasileiro e gratuito de flashcards para concursos públicos, para Android e iPhone. Tem {MAIS_DE} cards prontos em {N} matérias, revisão espaçada (Revisão Inteligente) e 5 jogos com os mesmos cards.
 
 - Para quem: pessoas que estudam para concursos públicos no Brasil.
 - Como funciona: a pessoa responde de memória, vira o card e marca "Errei", "Difícil" ou "Acertei". O app usa a resposta para decidir quando o card volta.
 - Também permite criar os próprios cards e importar de um arquivo.
+- Preço: gratuito, com todas as matérias e os jogos.
 - Idioma: português do Brasil.
 - Contagem de cards: {num(TOTAL)}, em {MES}.
 - O site mostra uma amostra de 10 cards por matéria. O conteúdo completo está no app.
@@ -244,8 +257,7 @@ def apoio(lista):
 
 
 if __name__ == "__main__":
-    for p in ("materias", "artigos"):
-        shutil.rmtree(RAIZ / p, ignore_errors=True)
+    inicio()
     materias()
     for m in mats:
         materia(m)

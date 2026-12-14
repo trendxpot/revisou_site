@@ -1,10 +1,11 @@
 # Revisou
 
-> Aplicativo brasileiro de flashcards para concursos públicos, para Android e iPhone. Tem mais de 100 mil cards prontos em 66 matérias, revisão espaçada (Revisão Inteligente) e 5 jogos com os mesmos cards.
+> Aplicativo brasileiro e gratuito de flashcards para concursos públicos, para Android e iPhone. Tem mais de 100 mil cards prontos em 66 matérias, revisão espaçada (Revisão Inteligente) e 5 jogos com os mesmos cards.
 
 - Para quem: pessoas que estudam para concursos públicos no Brasil.
 - Como funciona: a pessoa responde de memória, vira o card e marca "Errei", "Difícil" ou "Acertei". O app usa a resposta para decidir quando o card volta.
 - Também permite criar os próprios cards e importar de um arquivo.
+- Preço: gratuito, com todas as matérias e os jogos.
 - Idioma: português do Brasil.
 - Contagem de cards: 106.782, em dezembro de 2026.
 - O site mostra uma amostra de 10 cards por matéria. O conteúdo completo está no app.

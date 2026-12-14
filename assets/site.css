@@ -140,7 +140,7 @@ kbd{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 
 .faq{display:grid;grid-template-columns:minmax(0,382px) minmax(0,1fr);gap:28px}
 .faq>div:first-child{padding-top:8px}
 .faq h2{font-size:clamp(26px,2.9vw,41px);line-height:1.13}
-.vai{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:var(--pd);font-weight:600;font-size:16px}
+.vai{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;min-height:44px;color:var(--pd);font-weight:600;font-size:16px}
 .vai svg{width:18px;height:18px;transition:transform .2s var(--ease)}
 .faq .vai{margin-top:18px}
 .sanfona{display:grid;gap:12px;align-content:start}
