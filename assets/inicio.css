@@ -156,6 +156,7 @@ html:not(.js) .escolha select,html:not(.js) .escolha .ch{display:none}
 .pilulas button:active{transform:scale(.97)}
 .pilulas svg{width:17px;height:17px}
 .pilulas [aria-selected=true]{background:#fff;border-color:#fff;color:var(--pd);font-weight:600}
+.exemplo{margin-top:16px;font-size:13px;color:#bdb8e0}
 .jgs{min-height:322px;display:grid}
 .jogo{display:flex;flex-direction:column;padding:30px 34px 34px;border:1px solid rgba(255,255,255,.17);border-radius:var(--r);background:rgba(18,13,62,.5);animation:entra .3s var(--ease)}
 .jt{display:flex;align-items:center;justify-content:space-between;gap:12px}

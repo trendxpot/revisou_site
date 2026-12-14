@@ -13,7 +13,7 @@ linha = lambda i, cor, t, s: f'<div class="item"><i class="{cor}">{AP(i)}</i><di
 destaque = lambda a, b, c, d: f'<div class="dest"><small>{a}</small><b>{b}</b><span>{c}</span><em>{d}</em></div>'
 
 HOJE = "<h4>Hoje</h4><p>Sua revisão do dia está pronta.</p>" + destaque("Para hoje", "24 cards para revisar", "3 matérias da sua área", "Revisar agora") + linha("book", "", "Direito Constitucional", "10 cards") + linha("book", "v", "Português", "8 cards") + linha("book", "a", "Informática", "6 cards")
-JOGOS = "<h4>Jogos</h4><p>Estude jogando. Erros viram revisão.</p>" + destaque("Desafio do dia", "Contra o relógio", "60 s · toda a sua área", "Jogar") + linha("search", "r", "Pegadinha da banca", "Ache a palavra trocada") + linha("link", "v", "Ligue os pares", "Termo com definição") + linha("abc", "a", "Forca", "Descubra o termo pela dica")
+JOGOS = "<h4>Jogos</h4><p>Estude jogando, com os seus cards.</p>" + destaque("Desafio do dia", "Contra o relógio", "60 s · toda a sua área", "Jogar") + linha("search", "r", "Pegadinha da banca", "Ache a palavra trocada") + linha("link", "v", "Ligue os pares", "Termo com definição") + linha("abc", "a", "Forca", "Descubra o termo pela dica")
 
 
 def corpo(g):
@@ -35,7 +35,7 @@ def corpo(g):
     demos = {
         "pares": (tempo("00:42"), "Ligue cada palavra ao seu plural.", f'<div class="pares">{par("a", [(0, "Cidadão"), (1, "Pão"), (2, "Mão")])}<svg class="fios" viewBox="0 0 100 180" preserveAspectRatio="none" aria-hidden="true"></svg>{par("b", [(2, "Mãos"), (0, "Cidadãos"), (1, "Pães")])}</div><p class="sr" id="pares-diz" aria-live="polite"></p>'),
         "relogio": (tempo("60 s"), "A resposta está certa?", '<div class="cartao"><b>Quem pode propor ação popular?</b><span>Qualquer cidadão.</span></div><div class="sn"><span class="no">Errado</span><span class="si">Certo</span></div>'),
-        "duelo": ("", "Desafie um amigo nas mesmas perguntas.", f'<div class="vs"><div><i>V</i><b>Você</b></div>{ic("swords")}<div><i class="o">A</i><b>Seu amigo</b></div></div><p class="obs">Ou deixe um duelo aberto para quem quiser aceitar.</p>'),
+        "duelo": ("", "Desafie um amigo nas mesmas perguntas.", f'<div class="vs"><div><i>V</i><b>Você</b></div>{ic("swords")}<div><i class="o">A</i><b>Seu amigo</b></div></div><p class="obs">O duelo também fica aberto para quem quiser aceitar.</p>'),
         "pegadinha": ("", "Ache a palavra que a banca trocou.", '<div class="cartao frase">Compete <s>concorrentemente</s> à União legislar sobre direito civil, comercial e penal.</div><p class="obs"><b>O certo é “privativamente”.</b></p>'),
         "forca": ("", "Descubra o termo pela dica do card.", '<div class="cartao"><span>A administração só pode fazer o que a lei permite.</span></div><div class="letras" role="img" aria-label="Palavra de dez letras, parcialmente preenchida: L, E, em branco, A, L, em branco, D, A, D, E">' + "".join(f"<span>{c}</span>" for c in "LE AL DADE") + "</div>"),
     }
@@ -52,7 +52,7 @@ def corpo(g):
 <div class="meio"><div class="cel"><div class="visor rev"><div class="rv-t"><span>✕</span><b>Direito Constitucional</b><em>1 de 10</em></div><div class="rv-b"><i></i></div>
 <div class="vira"><div class="gira"><div class="face"><span class="selo">PERGUNTA</span><p>Quem pode propor ação popular?</p><small>{AP("bolt")}Responda de cabeça e confira</small></div><div class="face verso"><span class="selo">RESPOSTA</span><p>Qualquer cidadão.</p><small>{AP("book")}CF, art. 5º, LXXIII</small></div></div></div>
 <div class="rv-a"><span class="mostra">Mostrar resposta</span><div><span class="r">Errei</span><span class="a">Difícil</span><span class="v">Acertei</span></div></div></div></div></div>
-<div class="aviso um"><i class="v">{AP("check")}</i><span><b>Acertei</b>o card volta mais tarde</span></div><div class="aviso dois"><i>{AP("game")}</i><span><b>5 jogos</b>erros viram revisão</span></div>
+<div class="aviso um"><i class="v">{AP("check")}</i><span><b>Acertei</b>o card volta mais tarde</span></div><div class="aviso dois"><i>{AP("game")}</i><span><b>5 jogos</b>com os mesmos cards</span></div>
 </div></div>
 <ul class="numeros"><li><b>100 mil+</b>flashcards prontos</li><li><b>{len(mats)}</b>matérias</li><li><b>5</b>jogos</li></ul>
 </div></section>
@@ -69,7 +69,7 @@ def corpo(g):
 </div></section>
 
 <section class="sec jogos" id="jogos"><div class="wrap par">
-<div><p class="rot">{ic("gamepad-2")}Jogos</p><h2 class="g">Estude jogando.</h2><p class="des">Pratique com os mesmos cards em 5 jogos no app. O que você errar volta para a revisão.</p><div class="pilulas" role="tablist" aria-label="Jogos do app">{abas}</div></div>
+<div><p class="rot">{ic("gamepad-2")}Jogos</p><h2 class="g">Estude jogando.</h2><p class="des">Pratique com os mesmos cards em 5 jogos no app. No fim da partida, você vê o que errou.</p><div class="pilulas" role="tablist" aria-label="Jogos do app">{abas}</div><p class="exemplo">Demonstrações com dados de exemplo.</p></div>
 <div class="jgs">{paineis}</div>
 </div></section>
 
