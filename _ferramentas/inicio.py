@@ -13,7 +13,7 @@ linha = lambda i, cor, t, s: f'<div class="item"><i class="{cor}">{AP(i)}</i><di
 destaque = lambda a, b, c, d: f'<div class="dest"><small>{a}</small><b>{b}</b><span>{c}</span><em>{d}</em></div>'
 
 HOJE = "<h4>Hoje</h4><p>Sua revisão do dia está pronta.</p>" + destaque("Para hoje", "24 cards para revisar", "3 matérias da sua área", "Revisar agora") + linha("book", "", "Direito Constitucional", "10 cards") + linha("book", "v", "Português", "8 cards") + linha("book", "a", "Informática", "6 cards")
-JOGOS = "<h4>Jogos</h4><p>Estude jogando, com os seus cards.</p>" + destaque("Desafio do dia", "Contra o relógio", "60 s · toda a sua área", "Jogar") + linha("search", "r", "Pegadinha da banca", "Ache a palavra trocada") + linha("link", "v", "Ligue os pares", "Termo com definição") + linha("abc", "a", "Forca", "Descubra o termo pela dica")
+JOGOS = "<h4>Jogos</h4><p>Estude jogando, com os cards da sua área.</p>" + destaque("Desafio do dia", "Contra o relógio", "60 s · toda a sua área", "Jogar") + linha("search", "r", "Pegadinha da banca", "Ache a palavra trocada") + linha("link", "v", "Ligue os pares", "Termo com definição") + linha("abc", "a", "Forca", "Descubra o termo pela dica")
 
 
 def corpo(g):
@@ -69,7 +69,7 @@ def corpo(g):
 </div></section>
 
 <section class="sec jogos" id="jogos"><div class="wrap par">
-<div><p class="rot">{ic("gamepad-2")}Jogos</p><h2 class="g">Estude jogando.</h2><p class="des">Pratique com os mesmos cards em 5 jogos no app. No fim da partida, você vê o que errou.</p><div class="pilulas" role="tablist" aria-label="Jogos do app">{abas}</div><p class="exemplo">Demonstrações com dados de exemplo.</p></div>
+<div><p class="rot">{ic("gamepad-2")}Jogos</p><h2 class="g">Estude jogando.</h2><p class="des">Pratique com os mesmos cards em 5 jogos no app. Em cada jogo, você vê o que errou.</p><div class="pilulas" role="tablist" aria-label="Jogos do app">{abas}</div><p class="exemplo">Demonstrações com dados de exemplo.</p></div>
 <div class="jgs">{paineis}</div>
 </div></section>
 
