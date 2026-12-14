@@ -1,0 +1,93 @@
+# Revisou
+
+> Aplicativo brasileiro de flashcards para concursos públicos, para Android e iPhone. Tem mais de 100 mil cards prontos em 66 matérias, revisão espaçada (Revisão Inteligente) e 5 jogos com os mesmos cards.
+
+- Para quem: pessoas que estudam para concursos públicos no Brasil.
+- Como funciona: a pessoa responde de memória, vira o card e marca "Errei", "Difícil" ou "Acertei". O app usa a resposta para decidir quando o card volta.
+- Também permite criar os próprios cards e importar de um arquivo.
+- Idioma: português do Brasil.
+- Contagem de cards: 106.782, em dezembro de 2026.
+- O site mostra uma amostra de 10 cards por matéria. O conteúdo completo está no app.
+
+## Baixar
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.wz.revisou)
+- [App Store](https://apps.apple.com/br/app/revisou/id6826603370)
+
+## Páginas principais
+
+- [Todas as matérias](https://revisou.com/materias/)
+- [Como revisar para concurso sem esquecer o que estudou](https://revisou.com/artigos/como-revisar-para-concurso/): Um jeito simples de revisar para concurso: responder de memória, conferir o que faltou e voltar ao card no intervalo certo.
+- [Revisou ou Anki: qual usar para concursos?](https://revisou.com/artigos/revisou-ou-anki/): Compare Revisou e Anki para concursos: cards prontos, criação dos próprios cards, revisão espaçada e jogos. Veja quando escolher cada um.
+- [Flashcards funcionam para concurso?](https://revisou.com/artigos/flashcards-funcionam-para-concurso/): O que a pesquisa sobre memória diz dos flashcards, para que parte do edital eles ajudam e quando outro método é melhor.
+- [Quantos flashcards fazer por dia?](https://revisou.com/artigos/quantos-flashcards-por-dia/): Não existe número mágico de flashcards por dia. Veja como calcular o seu a partir do tempo que você tem e sem acumular revisão.
+- [Suporte](https://revisou.com/suporte.html)
+
+## Matérias
+
+- [Direito Administrativo](https://revisou.com/materias/direito-administrativo/): 25.010 cards
+- [Português](https://revisou.com/materias/portugues/): 18.512 cards
+- [Direito Constitucional](https://revisou.com/materias/direito-constitucional/): 16.201 cards
+- [Administração Pública](https://revisou.com/materias/administracao-publica/): 9.422 cards
+- [Informática](https://revisou.com/materias/informatica/): 9.101 cards
+- [Raciocínio Lógico](https://revisou.com/materias/raciocinio-logico/): 3.794 cards
+- [Ética na Administração Pública](https://revisou.com/materias/etica-na-administracao-publica/): 1.593 cards
+- [Direito Tributário](https://revisou.com/materias/direito-tributario/): 1.182 cards
+- [Direito Penal](https://revisou.com/materias/direito-penal/): 948 cards
+- [Direito Processual Civil](https://revisou.com/materias/direito-processual-civil/): 942 cards
+- [Direito Civil](https://revisou.com/materias/direito-civil/): 895 cards
+- [Contabilidade Geral](https://revisou.com/materias/contabilidade-geral/): 812 cards
+- [Direito Processual Penal](https://revisou.com/materias/direito-processual-penal/): 786 cards
+- [Direito do Trabalho](https://revisou.com/materias/direito-do-trabalho/): 657 cards
+- [Lei 8.112/1990](https://revisou.com/materias/lei-8112/): 571 cards
+- [Estatística](https://revisou.com/materias/estatistica/): 503 cards
+- [Direito Ambiental](https://revisou.com/materias/direito-ambiental/): 469 cards
+- [Direito Processual do Trabalho](https://revisou.com/materias/direito-processual-do-trabalho/): 452 cards
+- [Economia](https://revisou.com/materias/economia/): 444 cards
+- [Direito Financeiro](https://revisou.com/materias/direito-financeiro/): 414 cards
+- [Legislação de Trânsito](https://revisou.com/materias/legislacao-de-transito/): 408 cards
+- [Direito Empresarial](https://revisou.com/materias/direito-empresarial/): 407 cards
+- [Direito Previdenciário](https://revisou.com/materias/direito-previdenciario/): 407 cards
+- [Direito Aduaneiro](https://revisou.com/materias/direito-aduaneiro/): 406 cards
+- [Ciência de Dados e IA](https://revisou.com/materias/ciencia-de-dados-e-inteligencia-artificial/): 398 cards
+- [Legislação Penal Especial](https://revisou.com/materias/legislacao-penal-especial/): 397 cards
+- [Legislação Educacional (LDB)](https://revisou.com/materias/legislacao-educacional-ldb/): 388 cards
+- [Matemática](https://revisou.com/materias/matematica/): 387 cards
+- [Administração Geral](https://revisou.com/materias/administracao-geral/): 354 cards
+- [Administração Financeira e Orçamentária](https://revisou.com/materias/administracao-financeira-e-orcamentaria/): 352 cards
+- [Segurança da Informação](https://revisou.com/materias/seguranca-da-informacao/): 351 cards
+- [Enfermagem](https://revisou.com/materias/enfermagem/): 348 cards
+- [Mercado Financeiro e de Capitais](https://revisou.com/materias/mercado-financeiro-e-de-capitais/): 345 cards
+- [Administração de Materiais e Patrimônio](https://revisou.com/materias/administracao-de-materiais-e-patrimonio/): 345 cards
+- [Direito do Consumidor](https://revisou.com/materias/direito-do-consumidor/): 344 cards
+- [Auditoria](https://revisou.com/materias/auditoria/): 344 cards
+- [Medicina Legal](https://revisou.com/materias/medicina-legal/): 323 cards
+- [Serviço Social](https://revisou.com/materias/servico-social/): 311 cards
+- [ECA (Lei 8.069/1990)](https://revisou.com/materias/eca-estatuto-da-crianca-e-do-adolescente/): 302 cards
+- [Direitos Humanos](https://revisou.com/materias/direitos-humanos/): 299 cards
+- [Didática](https://revisou.com/materias/didatica/): 299 cards
+- [Matemática Financeira](https://revisou.com/materias/matematica-financeira/): 298 cards
+- [Direito Eleitoral](https://revisou.com/materias/direito-eleitoral/): 297 cards
+- [Macroeconomia](https://revisou.com/materias/macroeconomia/): 297 cards
+- [Contabilidade de Custos](https://revisou.com/materias/contabilidade-de-custos/): 297 cards
+- [Análise das Demonstrações Contábeis](https://revisou.com/materias/analise-das-demonstracoes-contabeis/): 297 cards
+- [Inglês](https://revisou.com/materias/ingles/): 297 cards
+- [Arquivologia](https://revisou.com/materias/arquivologia/): 291 cards
+- [Contabilidade Pública](https://revisou.com/materias/contabilidade-publica/): 277 cards
+- [Legislação do SUS](https://revisou.com/materias/legislacao-do-sus/): 270 cards
+- [Políticas Públicas](https://revisou.com/materias/politicas-publicas/): 261 cards
+- [Física](https://revisou.com/materias/fisica/): 257 cards
+- [Gestão de Pessoas](https://revisou.com/materias/gestao-de-pessoas/): 255 cards
+- [Comércio Exterior](https://revisou.com/materias/comercio-exterior/): 254 cards
+- [Controle Interno e Externo](https://revisou.com/materias/controle-interno-e-externo/): 251 cards
+- [Lei de Execução Penal (LEP)](https://revisou.com/materias/lei-de-execucao-penal/): 251 cards
+- [Conhecimentos Bancários](https://revisou.com/materias/conhecimentos-bancarios/): 250 cards
+- [Segurança Pública](https://revisou.com/materias/seguranca-publica/): 249 cards
+- [Criminalística](https://revisou.com/materias/criminalistica/): 248 cards
+- [Microeconomia](https://revisou.com/materias/microeconomia/): 247 cards
+- [Governança e Gestão de Riscos](https://revisou.com/materias/governanca-e-gestao-de-riscos/): 247 cards
+- [Criminologia](https://revisou.com/materias/criminologia/): 246 cards
+- [Finanças Públicas](https://revisou.com/materias/financas-publicas/): 246 cards
+- [Auditoria Governamental](https://revisou.com/materias/auditoria-governamental/): 238 cards
+- [Redação Oficial](https://revisou.com/materias/redacao-oficial/): 237 cards
+- [Lei Maria da Penha](https://revisou.com/materias/lei-maria-da-penha/): 201 cards

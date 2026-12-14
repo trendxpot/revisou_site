@@ -1,0 +1,46 @@
+/* Topo e rodapé comuns. Prefixo "t-" para não colidir com o CSS das páginas antigas. */
+.t-topo{position:sticky;top:0;z-index:60;height:80px;background:rgba(255,255,255,.94);-webkit-backdrop-filter:saturate(1.6) blur(18px);backdrop-filter:saturate(1.6) blur(18px);border-bottom:1px solid #e7e8ed;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#1b1a33;line-height:1.5}
+.t-topo a,.t-rodape a{text-decoration:none;color:inherit}
+.t-topo svg,.t-rodape svg{width:20px;height:20px;flex-shrink:0}
+.t-in{width:min(1160px,calc(100% - 40px));height:100%;margin:auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:18px}
+.t-logo{justify-self:start;display:flex}
+.t-logo img{display:block;height:42px;width:auto}
+.t-in>nav{height:100%}
+.t-links{display:flex;height:100%;gap:32px;margin:0;padding:0;list-style:none;font-size:15px;font-weight:500;letter-spacing:-.01em}
+.t-links a{position:relative;display:flex;align-items:center;height:100%;transition:color .15s ease}
+.t-links a::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;border-radius:3px 3px 0 0;background:#6e5cec;transform:scaleX(0);transition:transform .22s cubic-bezier(.23,1,.32,1)}
+.t-links a[aria-current]{color:#5847dc;font-weight:600}
+.t-links a[aria-current]::after{transform:none}
+.t-fim{justify-self:end;display:flex;align-items:center}
+.t-topo .t-cta{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;border-radius:14px;color:#fff;font-size:15px;font-weight:600;background:linear-gradient(180deg,#6e5cec,#5847dc);box-shadow:0 8px 20px rgba(110,92,236,.26);transition:transform .16s ease}
+.t-cta:active{transform:scale(.97)}
+.t-topo .t-cta svg{width:18px;height:18px;color:#fff}
+.t-menu{display:none;width:44px;height:44px;margin-right:-10px;padding:10px;border:0;background:none;color:inherit;cursor:pointer;border-radius:12px}
+.t-topo .t-menu svg{width:24px;height:24px;display:block}
+.t-painel{position:absolute;top:calc(100% + 8px);left:12px;right:12px;padding:10px;background:#fff;border:1px solid #e7e8ed;border-radius:22px;box-shadow:0 24px 60px rgba(27,26,51,.2)}
+.t-painel[hidden]{display:none}
+.t-painel a{display:flex;align-items:center;justify-content:space-between;min-height:50px;padding:0 14px;border-radius:14px;font-size:17px;font-weight:600}
+.t-painel a[aria-current]{color:#5847dc;background:#f1efff}
+.t-painel a svg{color:#a09dba}
+.t-painel .t-cta{display:flex;justify-content:center;margin-top:8px}
+.t-rodape{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#5f6475;font-size:14px;line-height:1.5;background:#fff}
+.t-rodape>div{width:min(1160px,calc(100% - 40px));margin:auto;padding:34px 0 40px;display:flex;align-items:center;justify-content:space-between;gap:14px 22px;flex-wrap:wrap}
+.t-rodape nav{display:flex;align-items:center;gap:0 22px;flex-wrap:wrap}
+.t-rodape nav a{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.t-rodape svg{width:18px;height:18px}
+.t-topo :focus-visible,.t-rodape :focus-visible{outline:3px solid #5847dc;outline-offset:3px;border-radius:8px}
+@media(hover:hover){.t-links a:hover,.t-rodape a:hover{color:#5847dc}}
+@media(max-width:900px){
+  .t-topo{height:64px}
+  .t-in{grid-template-columns:1fr auto}
+  .t-in>nav,.t-fim>.t-cta{display:none}
+  .t-menu{display:block}
+  .t-logo img{height:34px}
+}
+@media(max-width:700px){
+  .t-rodape>div{flex-direction:column;justify-content:center;padding:22px 0 30px}
+  .t-rodape nav{justify-content:center}
+  .t-rodape nav a:last-child{flex-basis:100%;justify-content:center}
+  .t-rodape>div>span{order:2}
+}
+@media(prefers-reduced-motion:reduce){.t-topo *{transition:none}}

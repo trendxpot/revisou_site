@@ -1,0 +1,3038 @@
+[
+ {
+  "nome": "Direito Administrativo",
+  "total": 25010,
+  "cards": [
+   [
+    "Como se define o poder de polícia em sentido estrito?",
+    "É a atividade administrativa que condiciona e restringe direitos, bens ou atividades em benefício da coletividade."
+   ],
+   [
+    "Quais são os atributos do poder de polícia?",
+    "Discricionariedade, autoexecutoriedade e coercibilidade."
+   ],
+   [
+    "O que é revogação no contexto dos atos administrativos?",
+    "É o desfazimento de um ato administrativo válido por motivo de conveniência ou oportunidade (juízo de mérito), por decisão da própria Administração."
+   ],
+   [
+    "Quais são as formas de desfazimento dos atos administrativos?",
+    "Revogação (por mérito) e anulação (por ilegalidade)."
+   ],
+   [
+    "Qual a principal distinção entre autarquia e empresa pública?",
+    "Autarquia possui personalidade de direito público e empresa pública, de direito privado."
+   ],
+   [
+    "Quais são as formas clássicas de descentralização por delegação?",
+    "Concessão e permissão."
+   ],
+   [
+    "Qual a diferença entre reajuste e revisão nos contratos de concessão?",
+    "O reajuste é a atualização periódica da tarifa; a revisão visa restabelecer o equilíbrio econômico-financeiro diante de situações imprevistas."
+   ],
+   [
+    "Juridicamente, como são classificadas as agências reguladoras no Brasil?",
+    "São autarquias sob regime especial de direito público."
+   ],
+   [
+    "Em face de quem o particular deve ajuizar ação de indenização por danos causados por serviço público?",
+    "Em face da pessoa jurídica de direito público ou de direito privado prestadora de serviço público."
+   ],
+   [
+    "A legitimidade para propor ação de improbidade administrativa é exclusiva do Ministério Público?",
+    "Não. A pessoa jurídica interessada também possui legitimidade, de acordo com o STF."
+   ]
+  ]
+ },
+ {
+  "nome": "Português",
+  "total": 18512,
+  "cards": [
+   [
+    "Quando ocorre crase antes de palavras femininas?",
+    "Ocorre crase quando a preposição 'a' exigida por verbo ou nome se funde com o artigo definido feminino 'a' ou 'as'."
+   ],
+   [
+    "Qual a diferença entre um predicado verbal e um predicado nominal?",
+    "Predicado verbal tem como núcleo verbo de ação; predicado nominal tem verbo de ligação e predicativo do sujeito como núcleo."
+   ],
+   [
+    "Qual a regra de concordância para o verbo 'existir'?",
+    "O verbo 'existir' é pessoal e concorda em número com o núcleo do sujeito da oração."
+   ],
+   [
+    "Quando deve-se usar vírgula antes de 'mas' em uma frase?",
+    "A vírgula é usada antes de 'mas' para separar orações coordenadas adversativas que expressam ideia contrária."
+   ],
+   [
+    "Quando são acentuadas palavras com ditongo aberto 'ei' e 'oi'?",
+    "Palavras oxítonas com ditongo aberto 'ei' e 'oi' são acentuadas, como em 'anéis' e 'herói'."
+   ],
+   [
+    "Qual função da linguagem é usada quando o emissor expressa seus sentimentos ou emoções?",
+    "A função emotiva, que enfatiza a subjetividade do emissor."
+   ],
+   [
+    "É correto afirmar que o adjetivo em 'A mulher bonita chegou' tem a função de predicativo?",
+    "Não. O adjetivo 'bonita' é adjunto adnominal, pois modifica diretamente o substantivo 'mulher' dentro do sintagma nominal."
+   ],
+   [
+    "Em 'A caixa está repleta de cerveja', qual é a função sintática do termo 'de cerveja'?",
+    "'De cerveja' é complemento nominal, pois completa o sentido do adjetivo 'repleta'."
+   ],
+   [
+    "A frase 'Eles leem um livro por semana sem dificuldades.' está correta quanto ao uso do acento em 'leem'?",
+    "Sim, está correta. 'Leem' não recebe acento na norma culta da língua portuguesa."
+   ],
+   [
+    "Por que as orações adjetivas explicativas e restritivas são empregadas de maneira diferente em termos de pontuação?",
+    "Porque as explicativas acrescentam informação acessória e são isoladas por vírgulas, enquanto as restritivas são essenciais para identificar o antecedente e não são pontuadas."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito Constitucional",
+  "total": 16201,
+  "cards": [
+   [
+    "Quem pode impetrar um habeas corpus?",
+    "Qualquer pessoa, independentemente de incapacidade ou procuração."
+   ],
+   [
+    "Quais são as espécies de normas constitucionais segundo sua eficácia?",
+    "São três: normas de eficácia plena, normas de eficácia contida e normas de eficácia limitada."
+   ],
+   [
+    "Qual a diferença entre sistema de governo e forma de governo?",
+    "Sistema de governo é a relação entre Executivo e Legislativo; forma de governo é República ou Monarquia."
+   ],
+   [
+    "Quais são as cláusulas pétreas previstas no artigo 60, §4º, da Constituição Federal?",
+    "A forma federativa de Estado, o voto direto, secreto, universal e periódico; a separação dos Poderes; e os direitos e garantias individuais."
+   ],
+   [
+    "Quem pode impetrar Habeas Data?",
+    "Qualquer pessoa física ou jurídica, nacional ou estrangeira."
+   ],
+   [
+    "O que é a nacionalidade derivada?",
+    "Nacionalidade adquirida após o nascimento por ato de vontade, como a naturalização."
+   ],
+   [
+    "Qual emenda constitucional criou o Conselho Nacional de Justiça (CNJ)?",
+    "A Emenda Constitucional nº 45, de 2004."
+   ],
+   [
+    "Uma pessoa já identificada civilmente pode ser submetida à identificação criminal? Há exceções?",
+    "A pessoa civilmente identificada não será submetida à identificação criminal, exceto nas hipóteses previstas em lei."
+   ],
+   [
+    "O que acontece com um servidor estável que foi demitido e tem sua demissão invalidada por sentença judicial?",
+    "Será reintegrado ao cargo que exercia."
+   ],
+   [
+    "Quais princípios fundamentam a fiscalização realizada pelo Legislativo segundo o Art. 70, caput, da CF/88?",
+    "Legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas."
+   ]
+  ]
+ },
+ {
+  "nome": "Administração Pública",
+  "total": 9422,
+  "cards": [
+   [
+    "Qual é a principal diferença entre eficiência e eficácia?",
+    "Eficiência é o uso adequado dos recursos, focando em meios e custos; eficácia é o grau de alcance dos objetivos, focando em resultados."
+   ],
+   [
+    "O que a administração pública burocrática pressupõe segundo Max Weber?",
+    "Segundo Max Weber, a administração pública burocrática pressupõe racionalidade impessoal, hierarquia e regras formais."
+   ],
+   [
+    "Qual problema o modelo burocrático buscava combater ao surgir no século XIX?",
+    "O modelo burocrático surgiu para combater a corrupção e o nepotismo do patrimonialismo."
+   ],
+   [
+    "Qual é a base do poder no modelo patrimonialista?",
+    "No patrimonialismo, o poder baseia-se na tradição e na relação pessoal do governante com seus seguidores."
+   ],
+   [
+    "O que é accountability na administração pública?",
+    "Accountability é o dever do administrador público de prestar contas, garantindo a transparência das ações e a responsabilização pelos atos de gestão."
+   ],
+   [
+    "Quais são traços característicos da administração pública gerencial?",
+    "Autonomia ampliada por descentralização e delegação, com foco em resultados."
+   ],
+   [
+    "Ao avaliar os impactos gerados pelos produtos de uma organização, qual tipo de indicador deve ser utilizado?",
+    "Devem ser utilizados indicadores de impacto, que avaliam a efetividade das ações sobre os resultados e efeitos gerados."
+   ],
+   [
+    "Qual é a diferença entre insumos e processos no contexto de políticas públicas?",
+    "Insumos são os recursos necessários para implementar a política pública; processos são as ações que utilizam esses recursos para produzir bens e serviços."
+   ],
+   [
+    "Qual é a função do mapa estratégico no Balanced Scorecard (BSC)?",
+    "O mapa estratégico no BSC traduz missão, visão e estratégia em objetivos estratégicos distribuídos nas perspectivas, mostrando as relações de causa e efeito entre eles."
+   ],
+   [
+    "Qual a principal função do orçamento participativo no processo orçamentário?",
+    "Permitir a participação da população na definição de prioridades de investimentos e alocação de recursos, sem substituir as funções do Poder Executivo e do Poder Legislativo."
+   ]
+  ]
+ },
+ {
+  "nome": "Informática",
+  "total": 9101,
+  "cards": [
+   [
+    "O que é phishing scam?",
+    "Fraude que engana o usuário para obter dados pessoais e financeiros, combinando técnicas computacionais e engenharia social."
+   ],
+   [
+    "Qual é a diferença entre VPN e firewall?",
+    "A VPN oferece segurança na comunicação; o firewall monitora e controla o tráfego de rede."
+   ],
+   [
+    "Qual é a diferença central entre Suspender e Hibernar?",
+    "Suspender mantém o estado na RAM e consome energia; Hibernar salva o estado no disco e desliga o computador."
+   ],
+   [
+    "O que é uma macro no Excel?",
+    "Uma sequência de ações ou procedimentos que pode ser salva e reproduzida para automatizar tarefas repetitivas ou recorrentes."
+   ],
+   [
+    "Quando o Excel exibe o erro #REF!?",
+    "Quando uma fórmula contém uma referência inválida a uma célula ou intervalo, como após a exclusão do elemento referenciado."
+   ],
+   [
+    "O que é webmail?",
+    "É o acesso ao correio eletrônico por meio de uma interface web, usando um navegador."
+   ],
+   [
+    "Qual é a diferença entre as pastas Rascunhos e Saída?",
+    "Rascunhos: mensagens não enviadas por opção; Saída: mensagens não enviadas por impossibilidade."
+   ],
+   [
+    "Em qual grupo da guia Página Inicial ficam os comandos Copiar, Colar, Recortar e Pincel de Formatação?",
+    "Área de Transferência."
+   ],
+   [
+    "Por que códigos OTP enviados por SMS ou e-mail são menos seguros?",
+    "Porque podem ser interceptados quando o celular ou a conta de e-mail é comprometido."
+   ],
+   [
+    "Como o PowerPoint indica visualmente que um slide foi ocultado?",
+    "A numeração do slide aparece cortada."
+   ]
+  ]
+ },
+ {
+  "nome": "Raciocínio Lógico",
+  "total": 3794,
+  "cards": [
+   [
+    "O que é uma tautologia em lógica proposicional?",
+    "Uma proposição sempre verdadeira, independentemente dos valores das proposições componentes."
+   ],
+   [
+    "Quando a conjunção p ∧ q é verdadeira?",
+    "A conjunção p ∧ q é verdadeira somente quando p e q são ambas verdadeiras."
+   ],
+   [
+    "Quando uma condicional A → B é falsa?",
+    "Uma condicional A → B é falsa apenas quando A é verdadeira e B é falsa."
+   ],
+   [
+    "Qual é a equivalência lógica da negação de (p ∧ q)?",
+    "¬(p ∧ q) é equivalente a ¬p ∨ ¬q."
+   ],
+   [
+    "O que é a recíproca de uma condicional p → q?",
+    "É a condicional q → p."
+   ],
+   [
+    "Qual princípio assegura que uma proposição não pode ser verdadeira e falsa simultaneamente?",
+    "Princípio da não contradição."
+   ],
+   [
+    "O que caracteriza uma contingência nas proposições compostas?",
+    "A proposição composta pode ser verdadeira ou falsa, dependendo dos valores lógicos das proposições simples."
+   ],
+   [
+    "Se ontem foi domingo, que dia será depois de amanhã?",
+    "Quarta-feira."
+   ],
+   [
+    "Qual é a diferença entre o conectivo 'se e somente se' e 'somente se'?",
+    "'Se e somente se' expressa bicondicionalidade; 'somente se' indica condição necessária."
+   ],
+   [
+    "Quantos quadrados são formados em uma grade de 3x3 quadrados menores?",
+    "14 quadrados."
+   ]
+  ]
+ },
+ {
+  "nome": "Ética na Administração Pública",
+  "total": 1593,
+  "cards": [
+   [
+    "É permitido ao servidor promover manifestação de apreço ou desapreço no recinto da repartição?",
+    "Não. A Lei nº 8.112/1990, Art. 117, inciso V, veda ao servidor público promover manifestação de apreço ou desapreço no recinto da repartição."
+   ],
+   [
+    "O servidor público pode omitir informações sob alegação de que a verdade prejudica seus interesses pessoais?",
+    "Não, o servidor deve sempre prestar informações verdadeiras, independentemente dos interesses pessoais envolvidos."
+   ],
+   [
+    "Durante uma greve, o servidor pode deixar de zelar pela segurança coletiva?",
+    "Não. Mesmo em greve, o servidor deve preservar a defesa da vida e a segurança coletiva."
+   ],
+   [
+    "Um servidor público flagrado recebendo vantagem em razão do cargo responderá apenas administrativamente?",
+    "Não. A corrupção passiva é crime, punível com reclusão, e sujeita o servidor a sanções penais e administrativas."
+   ],
+   [
+    "Como deve proceder o servidor público vítima de intimidação por superior que deseja obter vantagens indevidas?",
+    "O servidor deve resistir à intimidação e denunciar a tentativa de obter vantagens indevidas por meio de ações ilegais ou antiéticas."
+   ],
+   [
+    "As Comissões de Ética Setoriais podem aplicar sanções disciplinares aos servidores?",
+    "Não, as Comissões de Ética Setoriais não aplicam sanções disciplinares formais; podem aplicar censura ética e encaminhar procedimentos para as autoridades competentes."
+   ],
+   [
+    "O que as Comissões de Ética devem fazer em caso de dúvida sobre a legalidade de uma questão?",
+    "Devem consultar previamente a área jurídica do órgão ou entidade para esclarecer a legalidade."
+   ],
+   [
+    "As Comissões de Ética podem se recusar a decidir alegando omissão do Código de Conduta da Alta Administração Federal?",
+    "Não, as Comissões de Ética devem decidir usando analogia e princípios administrativos, mesmo diante de omissão do Código de Conduta."
+   ],
+   [
+    "É função da Comissão de Ética Setorial representar sua entidade na Rede de Ética do Poder Executivo Federal?",
+    "Sim, a Comissão de Ética Setorial representa sua entidade ou órgão na Rede de Ética do Poder Executivo Federal."
+   ],
+   [
+    "Por que a Comissão de Ética Pública mantém um banco de dados de sanções aplicadas?",
+    "Para permitir consulta pelos órgãos da administração pública federal em processos de nomeação para cargos em comissão ou de alta relevância pública."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito Tributário",
+  "total": 1182,
+  "cards": [
+   [
+    "Quais são as cinco características essenciais da Competência Tributária atribuídas pela doutrina com base no CTN?",
+    "É indelegável, imprescritível, inalterável por lei ordinária, irrenunciável e facultativa."
+   ],
+   [
+    "Quais são as quatro espécies de normas complementares das leis, tratados e decretos elencadas no art. 100 do CTN?",
+    "1) Atos normativos das autoridades administrativas; 2) Decisões administrativas com eficácia normativa; 3) Costumes administrativos; e 4) Convênios entre os entes."
+   ],
+   [
+    "Qual é a natureza jurídica do ato de lançamento tributário na doutrina majoritária?",
+    "Possui natureza mista: declaratória da obrigação tributária e constitutiva do crédito tributário."
+   ],
+   [
+    "O que estabelece a Súmula 435 do STJ quanto à dissolução irregular de empresa e ao redirecionamento da execução fiscal?",
+    "Presume-se dissolvida irregularmente a empresa que deixa de funcionar em seu domicílio fiscal sem comunicação aos órgãos competentes, legitimando o redirecionamento ao sócio-gerente."
+   ],
+   [
+    "Na falta de eleição, qual é o domicílio tributário das pessoas jurídicas de direito privado ou firmas individuais?",
+    "O lugar da sua sede, ou, em relação aos atos ou fatos que derem origem à obrigação, o de cada estabelecimento."
+   ],
+   [
+    "Qual é o prazo legal para o ajuizamento dos Embargos à Execução Fiscal e a partir de quais três termos ele é contado?",
+    "Prazo de 30 dias contados: 1) do depósito; 2) da juntada da prova da fiança/seguro; ou 3) da intimação da penhora."
+   ],
+   [
+    "É legítima a incidência do ITCMD nos casos de inventário por morte presumida?",
+    "Sim. É legítima a incidência do ITCMD na declaração de morte presumida (Súmula 331 do STF)."
+   ],
+   [
+    "Quais são as três bases de cálculo possíveis para o Imposto de Importação (II)?",
+    "1) Alíquota específica (unidade de medida); 2) Alíquota ad valorem (preço normal ou similar); 3) Leilão (preço da arrematação)."
+   ],
+   [
+    "Além de veículos, embarcações e aeronaves, que categorias de bens e serviços a LC 214/2025 sujeita ao Imposto Seletivo?",
+    "Produtos fumígenos, bebidas alcoólicas, bebidas açucaradas, bens minerais (e carvão mineral), concursos de prognósticos e fantasy sport."
+   ],
+   [
+    "Uma empresa tem sobra de créditos de IBS e débito de CBS no mesmo mês. Pode compensar um com o outro?",
+    "Não. A apropriação é segregada e é vedada, em qualquer hipótese, a compensação cruzada entre IBS e CBS."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito Penal",
+  "total": 948,
+  "cards": [
+   [
+    "Cabe legítima defesa para proteger o patrimônio?",
+    "Sim. Qualquer direito pode ser defendido, inclusive o patrimônio, desde que a reação seja moderada e com os meios necessários."
+   ],
+   [
+    "A lei descreve um crime e nada diz sobre a forma culposa. Quem pratica o fato apenas por culpa pode ser punido por ele?",
+    "Não. A regra é punir só a conduta dolosa; o crime culposo depende de previsão expressa em lei (princípio da excepcionalidade do crime culposo)."
+   ],
+   [
+    "Quais critérios o Código Penal adota para a inimputabilidade do menor de 18 anos e para a do doente mental?",
+    "Para o menor de 18 anos, o biológico: basta a idade. Para o doente mental, o biopsicológico: além da doença, exige-se a incapacidade total de entender ou de se determinar no momento do fato."
+   ],
+   [
+    "Na ação penal privada, o que diferencia a renúncia ao direito de queixa do perdão do ofendido?",
+    "A renúncia é unilateral e ocorre antes da ação. O perdão ocorre depois de iniciada a ação, até o trânsito em julgado da condenação, e só produz efeito se o querelado o aceitar."
+   ],
+   [
+    "No peculato doloso, devolver o dinheiro antes do recebimento da denúncia extingue a punibilidade?",
+    "Não. A extinção pela reparação vale só para o peculato culposo. No doloso, a devolução voluntária pode gerar arrependimento posterior, com redução de um a dois terços."
+   ],
+   [
+    "Preso foge da cadeia sem usar violência contra ninguém. Ele comete o crime do art. 352?",
+    "Não. A evasão só é crime se o preso usa violência contra a pessoa; a fuga simples pode gerar falta disciplinar."
+   ],
+   [
+    "Gestor dispensa licitação fora das hipóteses legais e contrata diretamente uma empresa. Qual crime?",
+    "Contratação direta ilegal (art. 337-E): admitir, possibilitar ou dar causa à contratação direta fora das hipóteses previstas em lei. Pena de 4 a 8 anos."
+   ],
+   [
+    "Qual o principal efeito da reabilitação sobre as penas aplicadas?",
+    "Assegura ao condenado o sigilo dos registros sobre seu processo e condenação."
+   ],
+   [
+    "Prescrito o crime, ainda é possível impor medida de segurança ao inimputável?",
+    "Não. Extinta a punibilidade, não se impõe medida de segurança nem subsiste a que tenha sido imposta."
+   ],
+   [
+    "Calúnia feita por meio de comunicação: como deve ser a retratação, se o ofendido quiser?",
+    "Pelos mesmos meios em que se praticou a ofensa (art. 143, parágrafo único)."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito Processual Civil",
+  "total": 942,
+  "cards": [
+   [
+    "O Ministério Público sempre tem prazo em dobro no processo civil?",
+    "Não. Tem prazo em dobro a partir da intimação pessoal, mas o benefício não se aplica quando a lei fixar de forma expressa prazo próprio para o MP."
+   ],
+   [
+    "No CPC, o recorrente precisa da concordância do recorrido ou dos litisconsortes para desistir do recurso?",
+    "Não. O recorrente pode desistir a qualquer tempo, sem anuência do recorrido ou dos litisconsortes."
+   ],
+   [
+    "Pelo CPC, depois de publicada a sentença, em que casos o próprio juiz pode alterá-la?",
+    "Para corrigir, de ofício ou a pedido, inexatidões materiais ou erros de cálculo, e por meio de embargos de declaração."
+   ],
+   [
+    "Pelo CPC, a parte pode revogar a confissão que fez?",
+    "Não, a confissão é irrevogável. Pode, porém, ser anulada se decorreu de erro de fato ou de coação, em ação exclusiva do confitente."
+   ],
+   [
+    "Qual é a consequência jurídica da alienação de bem em fraude à execução?",
+    "A alienação é ineficaz em relação ao exequente, sem necessidade de anulá-la."
+   ],
+   [
+    "Além de litisconsorte que contesta e direitos indisponíveis, quando a revelia não gera presunção de veracidade?",
+    "Quando faltar instrumento indispensável à prova do ato, ou quando as alegações do autor forem inverossímeis ou contrariadas por prova dos autos."
+   ],
+   [
+    "No CPC, indeferida a petição inicial, qual o recurso do autor e o que o juiz pode fazer ao recebê-lo?",
+    "O autor pode apelar, e o juiz pode retratar-se em 5 dias. Sem retratação, o réu é citado para responder ao recurso."
+   ],
+   [
+    "Quais vícios ligados ao julgador autorizam a ação rescisória?",
+    "Decisão proferida por prevaricação, concussão ou corrupção do juiz, ou por juiz impedido ou juízo absolutamente incompetente."
+   ],
+   [
+    "Quantas denunciações sucessivas da lide o CPC admite?",
+    "Uma única, promovida pelo denunciado contra seu antecessor imediato ou responsável. O denunciado sucessivo não pode denunciar de novo; o regresso vai por ação autônoma."
+   ],
+   [
+    "Execução de título extrajudicial e ação de conhecimento sobre o mesmo ato jurídico podem ser tratadas como conexas?",
+    "Sim. O CPC aplica a regra da conexão a essa hipótese, assim como às execuções fundadas no mesmo título."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito Civil",
+  "total": 895,
+  "cards": [
+   [
+    "Após o Estatuto da Pessoa com Deficiência (Lei 13.146/2015), quem é absolutamente incapaz no Código Civil?",
+    "Apenas os menores de 16 anos."
+   ],
+   [
+    "Onde se abre a sucessão?",
+    "No lugar do último domicílio do falecido."
+   ],
+   [
+    "Contrato fixa que a pretensão de cobrança prescreverá em 15 anos. A cláusula vale?",
+    "Não. Os prazos de prescrição não podem ser alterados por acordo das partes."
+   ],
+   [
+    "Na comunhão parcial, o prêmio de loteria ganho por um cônjuge durante o casamento se comunica?",
+    "Sim. Bens adquiridos por fato eventual entram na comunhão."
+   ],
+   [
+    "O devedor responde em regra por prejuízos resultantes de caso fortuito ou força maior?",
+    "Não, salvo se expressamente houver por eles se responsabilizado."
+   ],
+   [
+    "Quando o motivo ilícito torna nulo o negócio jurídico?",
+    "Quando é o motivo determinante e comum a ambas as partes."
+   ],
+   [
+    "Na redução, majoração ou exoneração de alimentos, desde quando valem os efeitos da sentença?",
+    "Retroagem à citação, vedadas a compensação e a devolução dos valores já pagos."
+   ],
+   [
+    "Sem acordo entre pais aptos, aplica-se a guarda compartilhada. Em que casos ela não será aplicada?",
+    "Se um dos genitores declarar ao juiz que não deseja a guarda ou se houver elementos que evidenciem a probabilidade de risco de violência doméstica ou familiar."
+   ],
+   [
+    "A garantia contra a evicção existe quando o bem foi adquirido em hasta pública?",
+    "Sim. Nos contratos onerosos o alienante responde pela evicção, ainda que a aquisição tenha sido em hasta pública."
+   ],
+   [
+    "A nulidade do negócio simulado prejudica terceiros de boa-fé?",
+    "Não. O Código Civil ressalva os direitos de terceiros de boa-fé em face dos contraentes do negócio simulado."
+   ]
+  ]
+ },
+ {
+  "nome": "Contabilidade Geral",
+  "total": 812,
+  "cards": [
+   [
+    "Qual é a fórmula do Custo das Mercadorias Vendidas (CMV) no sistema de inventário?",
+    "CMV = Estoque Inicial + Compras Líquidas - Estoque Final."
+   ],
+   [
+    "Quais são os sinônimos técnicos adotados em provas para o Patrimônio Líquido?",
+    "Situação Líquida, Capital Próprio, Recursos Próprios e Passivo Não Exigível."
+   ],
+   [
+    "Qual é o foco organizacional do Livro Razão?",
+    "A conta contábil (análise sistemática)."
+   ],
+   [
+    "O uso de estimativas contábeis razoáveis compromete a confiabilidade das demonstrações contábeis?",
+    "Não, o uso de estimativas razoáveis é essencial para a elaboração das demonstrações e não reduz a sua confiabilidade."
+   ],
+   [
+    "Existe um Plano de Contas padrão universal aplicável compulsoriamente a todas as entidades?",
+    "Não. Cada entidade deve elaborar o seu próprio plano de contas conforme suas peculiaridades e necessidades."
+   ],
+   [
+    "Quem deve assinar as Demonstrações Financeiras de uma companhia?",
+    "Os administradores e os contabilistas legalmente habilitados."
+   ],
+   [
+    "Como deve ser mensurada a provisão quando o efeito do valor do dinheiro no tempo for material?",
+    "A provisão deve ser mensurada pelo Valor Presente dos desembolsos esperados para liquidação da obrigação."
+   ],
+   [
+    "Qual é a ordem obrigatória prevista na Lei 6.404/76 para a absorção/compensação de Prejuízos Acumulados?",
+    "1º Lucros Acumulados; 2º Reservas de Lucros (todas); 3º Reserva Legal."
+   ],
+   [
+    "Qual é o objetivo técnico da Reserva para Contingências e sobre qual tipo de evento ela incide?",
+    "Compensar, em exercício futuro, a diminuição do lucro decorrente de perda julgada provável e estimável decorrente de fato gerador futuro (ex: secas, inundações)."
+   ],
+   [
+    "A Propriedade Mantida para Investimento mensurada pelo Método do Valor Justo sofre depreciação periódica?",
+    "Não. Quando avaliada pelo Método do Valor Justo não há encargo de depreciação."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito Processual Penal",
+  "total": 786,
+  "cards": [
+   [
+    "Qual é a finalidade do inquérito policial?",
+    "Apurar a infração penal (materialidade e circunstâncias) e sua autoria, reunindo elementos para que o titular da ação penal decida se vai acusar."
+   ],
+   [
+    "Dois vizinhos identificados cometem juntos um crime de ação privada. A vítima pode escolher processar só um deles?",
+    "Não. Pelo princípio da indivisibilidade, a queixa contra um obriga ao processo de todos, e o Ministério Público fiscaliza isso."
+   ],
+   [
+    "O juiz pode usar elementos do inquérito para reforçar uma condenação apoiada em provas produzidas em juízo?",
+    "Sim. O CPP proíbe o uso exclusivo dos elementos informativos, não o uso deles em conjunto com provas judiciais."
+   ],
+   [
+    "Surgem provas da culpa de réu absolvido com trânsito em julgado. O MP pode pedir revisão criminal?",
+    "Não. A revisão criminal só existe em favor do condenado; não há revisão pro societate."
+   ],
+   [
+    "Intimado, o réu não comparece ao interrogatório. O juiz pode mandar conduzi-lo à força para ser interrogado?",
+    "Não. Para o STF, a condução coercitiva de réu ou investigado para interrogatório não foi recepcionada pela Constituição."
+   ],
+   [
+    "O juiz já atuou no mesmo processo como testemunha. Ele pode julgá-lo?",
+    "Não. É hipótese de impedimento."
+   ],
+   [
+    "A gestante e o preso extremamente debilitado por doença grave podem ter a preventiva substituída por domiciliar?",
+    "Sim. Ambos estão no rol do art. 318 do CPP."
+   ],
+   [
+    "No rito ordinário do CPP, qual recurso cabe da decisão que não recebe a denúncia? E da que recebe?",
+    "Do não recebimento cabe recurso em sentido estrito. Do recebimento não há recurso previsto no CPP, mas a defesa pode impetrar habeas corpus se houver coação ilegal."
+   ],
+   [
+    "Além dos crimes inafiançáveis, em que situações o CPP nega fiança?",
+    "A quem já quebrou fiança no mesmo processo, na prisão civil ou militar e quando presentes os motivos da preventiva."
+   ],
+   [
+    "Um crime comum é conexo com um crime militar. Os dois serão reunidos em um só processo?",
+    "Não. A conexão não gera unidade de processo no concurso entre a jurisdição comum e a militar. O mesmo vale entre a comum e o juízo de menores."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito do Trabalho",
+  "total": 657,
+  "cards": [
+   [
+    "Como a CLT define o empregador?",
+    "É a empresa, individual ou coletiva, que, assumindo os riscos da atividade econômica, admite, assalaria e dirige a prestação pessoal de serviços."
+   ],
+   [
+    "Caso: o empregado concorda, por escrito, com uma alteração que reduz seus benefícios. A alteração é válida?",
+    "Não. Mesmo com mútuo consentimento, a alteração que cause prejuízo direto ou indireto ao empregado é nula."
+   ],
+   [
+    "A lei pode exigir autorização do Estado para a fundação de sindicato?",
+    "Não. Exige-se apenas o registro no órgão competente."
+   ],
+   [
+    "Comissionista puro que, num mês, vende pouco pode receber menos que o salário mínimo?",
+    "Não. A CF garante salário nunca inferior ao mínimo para quem recebe remuneração variável."
+   ],
+   [
+    "Qual a consequência para o empregado que comete falta grave durante o aviso prévio?",
+    "Perde o direito ao restante do prazo do aviso."
+   ],
+   [
+    "De quando se conta a prescrição do direito de reclamar a concessão ou o pagamento das férias?",
+    "Do término do período concessivo ou, se for o caso, da cessação do contrato de trabalho."
+   ],
+   [
+    "O adicional de transferência é pago definitivamente?",
+    "Não. É pagamento suplementar devido enquanto durar a situação de transferência, o que indica seu caráter provisório."
+   ],
+   [
+    "No teletrabalho, o tempo de uso de aplicativos e equipamentos fora da jornada normal é tempo à disposição ou sobreaviso?",
+    "Não, salvo previsão em acordo individual ou em acordo ou convenção coletiva."
+   ],
+   [
+    "Por quais instrumentos a CLT permite o registro de ponto por exceção à jornada regular?",
+    "Por acordo individual escrito, convenção coletiva ou acordo coletivo de trabalho."
+   ],
+   [
+    "O que é o termo de quitação anual de obrigações trabalhistas e onde é firmado?",
+    "Documento firmado perante o sindicato dos empregados, durante ou após o contrato, que discrimina as obrigações cumpridas e tem eficácia liberatória das parcelas nele especificadas."
+   ]
+  ]
+ },
+ {
+  "nome": "Estatuto dos Servidores Públicos Federais - Lei nº 8.112 de 1990",
+  "total": 571,
+  "cards": [
+   [
+    "Qual o destino do servidor não aprovado no estágio probatório (Lei 8.112/1990)?",
+    "É exonerado ou, se já estável, reconduzido ao cargo anteriormente ocupado."
+   ],
+   [
+    "Pela Lei 8.112/1990, como se calcula a gratificação natalina?",
+    "Corresponde a 1/12 da remuneração devida no mês de dezembro, por mês de exercício no ano."
+   ],
+   [
+    "Qual o prazo para conclusão do PAD ordinário e de quando ele conta?",
+    "Até 60 dias, prorrogáveis por igual prazo, contados da publicação do ato que constituir a comissão."
+   ],
+   [
+    "Como se contam os prazos previstos na Lei 8.112/1990?",
+    "Em dias corridos, excluindo o dia do começo e incluindo o do vencimento."
+   ],
+   [
+    "Pela Lei 8.112/1990, em que situações o substituto assume o cargo de chefia?",
+    "Nos afastamentos e impedimentos legais ou regulamentares do titular e na vacância do cargo."
+   ],
+   [
+    "Servidor sofre acidente no caminho de casa para o trabalho. Pela Lei 8.112/1990, isso se equipara a acidente em serviço?",
+    "Sim. Equiparam-se o dano sofrido no percurso residência e trabalho e o decorrente de agressão não provocada no exercício do cargo. A licença é com remuneração integral."
+   ],
+   [
+    "Quais direitos a Lei 8.112/1990 assegura ao servidor durante o PAD?",
+    "Acompanhar o processo pessoalmente ou por procurador, arrolar e reinquirir testemunhas, produzir provas e contraprovas e formular quesitos."
+   ],
+   [
+    "Morto o servidor que causou dano, seus herdeiros respondem pela reparação?",
+    "Sim. A obrigação se estende aos sucessores, mas só até o limite do valor da herança recebida."
+   ],
+   [
+    "A promoção interrompe o tempo de exercício do servidor (Lei 8.112/1990)?",
+    "Não. O tempo é contado no novo posicionamento a partir da publicação do ato de promoção."
+   ],
+   [
+    "Pela Lei 8.112/1990, que efeito o pedido de reconsideração e o recurso, quando cabíveis, têm sobre a prescrição?",
+    "Interrompem a prescrição."
+   ]
+  ]
+ },
+ {
+  "nome": "Estatística",
+  "total": 503,
+  "cards": [
+   [
+    "A média de X é 10. Se Y = 3X - 5, qual é a média de Y?",
+    "25. A média acompanha a transformação: 3 x 10 - 5 = 25."
+   ],
+   [
+    "P(A) = 0,5, P(B) = 0,4 e P(A e B) = 0,2. Quanto vale P(A ou B)?",
+    "0,7. P(A ou B) = 0,5 + 0,4 - 0,2. A interseção é subtraída porque foi contada duas vezes."
+   ],
+   [
+    "Qual é a moda do conjunto 2, 2, 5, 5, 9, 9?",
+    "Não há moda: o conjunto é amodal, porque todos os valores aparecem com a mesma frequência."
+   ],
+   [
+    "O que é o p-valor de um teste de hipóteses?",
+    "É a probabilidade, calculada supondo H0 verdadeira, de obter um resultado tão extremo quanto o observado ou mais extremo ainda, no sentido de H1."
+   ],
+   [
+    "Um teste teve p-valor de 0,03. Qual é a decisão sobre H0 ao nível de 5% e ao nível de 1%?",
+    "A 5%, rejeita-se H0, pois 0,03 é menor que 0,05. A 1%, não se rejeita, pois 0,03 é maior que 0,01."
+   ],
+   [
+    "Uma tabela de dupla entrada, por si só, demonstra relação de causa e efeito entre as variáveis?",
+    "Não. Ela resume frequências conjuntas e pode mostrar associação; associação não demonstra causalidade."
+   ],
+   [
+    "Para 10 observações, a variância calculada com divisor n é 18. Qual é a variância amostral, com divisor n - 1?",
+    "20. A soma dos quadrados dos desvios é 10 x 18 = 180, e 180 / 9 = 20."
+   ],
+   [
+    "Aumentar o tamanho da amostra elimina um erro sistemático de mensuração?",
+    "Não. Reduz o erro aleatório, mas o viés permanece se o instrumento ou o processo de medição for falho."
+   ],
+   [
+    "Uma função densidade de probabilidade pode assumir valor maior que 1?",
+    "Sim. A densidade não é probabilidade; o que deve ser igual a 1 é a área total. Exemplo: f(x) = 2 para x entre 0 e 0,5 tem área 2 x 0,5 = 1."
+   ],
+   [
+    "A desigualdade de Chebyshev exige que a distribuição seja normal?",
+    "Não. Vale para qualquer distribuição com média e variância finitas: P(|X - μ| ≥ kσ) ≤ 1/k², para k > 0."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito Ambiental",
+  "total": 469,
+  "cards": [
+   [
+    "Pela Lei 6.938/1981, o poluidor precisa ter agido com culpa para ser obrigado a reparar o dano ambiental?",
+    "Não. A responsabilidade é objetiva: ele deve indenizar ou reparar os danos ao meio ambiente e a terceiros afetados, independentemente de culpa."
+   ],
+   [
+    "Qual é a primeira prioridade na gestão e no gerenciamento de resíduos sólidos, segundo a PNRS?",
+    "A não geração de resíduos."
+   ],
+   [
+    "No Sisnama, como se classificam o Ibama e o ICMBio, os órgãos estaduais e os órgãos municipais de controle ambiental?",
+    "Ibama e ICMBio são órgãos executores; os órgãos estaduais são seccionais; os municipais são locais."
+   ],
+   [
+    "Pela Lei 15.190/2025, qual documento todo EIA deve gerar, e como ele deve ser redigido?",
+    "O Rima, que reflete as conclusões do EIA de forma objetiva e em linguagem acessível ao público em geral."
+   ],
+   [
+    "O Código Florestal permite o acesso de pessoas e animais às APPs?",
+    "Sim, para obtenção de água e para a realização de atividades de baixo impacto ambiental."
+   ],
+   [
+    "Monumento Natural pode abranger áreas particulares?",
+    "Sim, desde que seja possível compatibilizar os objetivos da unidade com o uso da terra e dos recursos naturais pelos proprietários."
+   ],
+   [
+    "Qual o destino prioritário dos animais apreendidos por infração ambiental?",
+    "A libertação em seu habitat. Se inviável ou não recomendável por razões sanitárias, a entrega a zoológicos, fundações ou entidades assemelhadas."
+   ],
+   [
+    "O crime de matar ou caçar fauna silvestre do art. 29 da Lei 9.605/1998 abrange os atos de pesca?",
+    "Não. A lei exclui expressamente os atos de pesca, que têm tipos próprios."
+   ],
+   [
+    "Pela LC 140/2011, quem define a tipologia das atividades de impacto ambiental local licenciadas pelos Municípios?",
+    "Os Conselhos Estaduais de Meio Ambiente, considerando porte, potencial poluidor e natureza da atividade."
+   ],
+   [
+    "Pela Lei 6.938/1981, qual é o prazo mínimo da servidão ambiental temporária?",
+    "15 anos. A servidão pode ser onerosa ou gratuita, temporária ou perpétua."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito Processual do Trabalho",
+  "total": 452,
+  "cards": [
+   [
+    "Qual recurso cabe contra a sentença definitiva ou terminativa de Vara do Trabalho, e em que prazo?",
+    "Recurso ordinário, no prazo de 8 dias, para o Tribunal Regional do Trabalho."
+   ],
+   [
+    "No sumaríssimo, o que ocorre se o reclamante não indicar o valor do pedido ou o endereço correto do reclamado?",
+    "A reclamação é arquivada e o reclamante é condenado ao pagamento de custas sobre o valor da causa."
+   ],
+   [
+    "Quando começa a fluir o prazo da prescrição intercorrente no processo do trabalho?",
+    "Quando o exequente deixa de cumprir determinação judicial no curso da execução."
+   ],
+   [
+    "Pela CLT, quando a parte vencida recorre, em que momento as custas devem ser pagas e comprovadas?",
+    "Dentro do prazo recursal. Sem recurso, as custas são pagas pelo vencido após o trânsito em julgado."
+   ],
+   [
+    "Pela CLT, o juiz do trabalho pode exigir que a parte adiante os honorários do perito? Pode parcelá-los?",
+    "Não pode exigir adiantamento para a perícia; pode deferir o parcelamento dos honorários periciais (art. 790-B, §§ 2º e 3º)."
+   ],
+   [
+    "Segundo a CF, a Justiça do Trabalho tem competência para cobrar contribuições sociais? Em que termos?",
+    "Sim. Executa, de ofício, as contribuições sociais do art. 195, I, a, e II, da CF, e seus acréscimos legais, decorrentes das sentenças que proferir."
+   ],
+   [
+    "Pela CLT, qual órgão processa e julga o inquérito para apuração de falta grave?",
+    "A Vara do Trabalho, em primeiro grau (art. 652, b)."
+   ],
+   [
+    "Na execução trabalhista, quando se faz a citação do executado por edital?",
+    "Quando ele, procurado por 2 vezes no espaço de 48 horas, não for encontrado. O edital é publicado no jornal oficial ou afixado na sede do juízo por 5 dias."
+   ],
+   [
+    "Pela CLT, quando cabe revisão de decisão que fixou condições de trabalho em dissídio coletivo?",
+    "Após mais de 1 ano de vigência, se mudaram as circunstâncias e as condições se tornaram injustas ou inaplicáveis."
+   ],
+   [
+    "Negada a homologação do acordo extrajudicial, quando o prazo prescricional suspenso volta a correr?",
+    "No dia útil seguinte ao trânsito em julgado da decisão que negou a homologação."
+   ]
+  ]
+ },
+ {
+  "nome": "Economia",
+  "total": 444,
+  "cards": [
+   [
+    "Qual a diferença entre crescimento econômico e desenvolvimento econômico?",
+    "Crescimento é aumento do produto; desenvolvimento abrange também transformações e melhorias nas condições de vida."
+   ],
+   [
+    "Qual a diferença entre juros nominais e reais?",
+    "Os nominais medem o retorno em moeda; os reais descontam a inflação, pela equação de Fisher: (1 + i) = (1 + r)(1 + π)."
+   ],
+   [
+    "O que indica o sinal da elasticidade-preço cruzada da demanda entre dois bens?",
+    "Positivo: substitutos. Negativo: complementares. Zero: bens independentes."
+   ],
+   [
+    "Qual é o sentido usual de uma política monetária contracionista?",
+    "Elevar juros ou restringir liquidez para moderar a demanda e pressões inflacionárias."
+   ],
+   [
+    "Por que a FPP costuma ser desenhada côncava em relação à origem?",
+    "Porque o custo de oportunidade é crescente: os recursos não são igualmente adequados à produção dos dois bens. Se o custo de oportunidade fosse constante, a FPP seria uma reta."
+   ],
+   [
+    "Qual é a diferença entre economias de escala e economias de escopo?",
+    "Escala: o custo médio de longo prazo cai quando a produção aumenta. Escopo: produzir dois ou mais bens em conjunto custa menos do que produzi-los em firmas separadas."
+   ],
+   [
+    "Qual é a diferença entre a meta da taxa Selic e a Selic efetiva?",
+    "A meta é fixada pelo Copom para orientar a política monetária; a efetiva é a taxa média das operações compromissadas de um dia lastreadas em títulos públicos federais."
+   ],
+   [
+    "O que marcou o período conhecido como milagre econômico brasileiro?",
+    "Crescimento muito elevado do produto entre o fim dos anos 1960 e o início dos anos 1970, acompanhado de concentração de renda."
+   ],
+   [
+    "A inflação foi de 5% em um período e de -2% no seguinte. Qual é a inflação acumulada?",
+    "2,9%. O cálculo é 1,05 x 0,98 = 1,029. A deflação entra com fator menor que 1."
+   ],
+   [
+    "Com ano-base fixo, o deflator do PIB é um índice de preços do tipo Laspeyres ou Paasche? Por quê?",
+    "Paasche. Ele compara o valor das quantidades atuais a preços atuais com o valor dessas mesmas quantidades a preços do ano-base."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito Financeiro",
+  "total": 414,
+  "cards": [
+   [
+    "Pela Lei 4.320/1964, em que consiste a liquidação da despesa?",
+    "Consiste na verificação do direito adquirido pelo credor, com base nos títulos e documentos comprobatórios do respectivo crédito."
+   ],
+   [
+    "Pode medida provisória dispor sobre PPA, LDO, orçamento e créditos adicionais?",
+    "Não, é vedado. A única ressalva é a abertura de crédito extraordinário, prevista no art. 167, § 3º."
+   ],
+   [
+    "A vedação constitucional de vincular receita a órgão, fundo ou despesa alcança taxas e contribuições?",
+    "Não. O art. 167, IV, proíbe a vinculação da receita de impostos; taxas e contribuições podem ter destinação vinculada."
+   ],
+   [
+    "Como se apura a receita corrente líquida na LRF?",
+    "Somam-se as receitas arrecadadas no mês em referência e nos onze anteriores, excluídas as duplicidades."
+   ],
+   [
+    "Em que prazo o TCU emite parecer prévio sobre as contas anuais do Presidente da República, e quem as julga?",
+    "O TCU tem sessenta dias a contar do recebimento; o julgamento cabe ao Congresso Nacional."
+   ],
+   [
+    "Em que prazo deve ser publicado o Relatório Resumido da Execução Orçamentária?",
+    "Até trinta dias após o encerramento de cada bimestre."
+   ],
+   [
+    "Pela LRF, para quais exercícios a renúncia de receita deve ter estimativa de impacto orçamentário-financeiro?",
+    "Para o exercício em que deva iniciar sua vigência e para os dois subsequentes, além de atender à LDO."
+   ],
+   [
+    "Em que situações a LRF proíbe a contratação de ARO?",
+    "Enquanto houver operação anterior da mesma natureza não integralmente resgatada e no último ano de mandato do Presidente, Governador ou Prefeito."
+   ],
+   [
+    "Caso: a prefeitura contrata reparo de conservação do telhado de uma escola. Como se classifica a despesa?",
+    "Despesa corrente de custeio, que inclui obras de conservação e adaptação de bens imóveis."
+   ],
+   [
+    "Pela Lei 4.320, quanto o Município pode empenhar no último mês do mandato do Prefeito?",
+    "No máximo o duodécimo da despesa prevista no orçamento vigente, salvo calamidade pública comprovada."
+   ]
+  ]
+ },
+ {
+  "nome": "Legislação de Trânsito (CTB)",
+  "total": 408,
+  "cards": [
+   [
+    "Pelo CTB, qual a velocidade máxima de um automóvel numa rodovia de pista simples sem sinalização regulamentadora?",
+    "100 km/h. Para os demais veículos, como caminhões e ônibus, é 90 km/h."
+   ],
+   [
+    "Pelo CTB, o pedestre que atravessa sobre a faixa, em local sem semáforo, tem prioridade de passagem?",
+    "Sim. Nos locais com semáforo, prevalecem as indicações da sinalização semafórica."
+   ],
+   [
+    "Pelo CTB, num cruzamento com placa de parada obrigatória e semáforo funcionando, qual indicação prevalece?",
+    "A do semáforo, que prevalece sobre os demais sinais."
+   ],
+   [
+    "Pelo CTB, motociclista usa capacete sem viseira e sem óculos de proteção. A infração é a mesma de conduzir sem capacete?",
+    "Não. Capacete sem viseira ou óculos é infração média, com retenção até regularização. Sem capacete é gravíssima, com suspensão do direito de dirigir."
+   ],
+   [
+    "Durante a Permissão para Dirigir, o condutor comete uma infração grave. Pelo CTB, ele recebe a CNH ao fim de um ano?",
+    "Não. A CNH só é conferida a quem não cometeu infração grave ou gravíssima nem é reincidente em infração média; caso contrário, reinicia todo o processo de habilitação."
+   ],
+   [
+    "Segundo o CTB, o Sistema Nacional de Trânsito é formado por órgãos e entidades de quais entes federativos?",
+    "Da União, dos Estados, do Distrito Federal e dos Municípios."
+   ],
+   [
+    "O agente de trânsito pode aplicar a suspensão do direito de dirigir no local da abordagem, de imediato, segundo o CTB?",
+    "Não. A suspensão e a cassação exigem decisão fundamentada da autoridade competente, em processo administrativo com amplo direito de defesa."
+   ],
+   [
+    "Um taxista somou 35 pontos em 12 meses, com três infrações gravíssimas. Cabe suspensão por pontos, segundo o CTB?",
+    "Não. Para quem exerce atividade remunerada ao veículo, o limite é de 40 pontos, independentemente da natureza das infrações."
+   ],
+   [
+    "Com recurso administrativo tempestivo ainda pendente, a multa pode impedir o licenciamento do veículo, segundo o CTB?",
+    "Não. Até o encerramento da instância administrativa, não cabe cobrança moratória nem restrição, inclusive para licenciamento e transferência."
+   ],
+   [
+    "Empregado público celetista pode ser agente competente para lavrar auto de infração, segundo o CTB?",
+    "Sim. O agente pode ser servidor civil, estatutário ou celetista, ou ainda policial militar designado pela autoridade de trânsito."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito Empresarial (Comercial)",
+  "total": 407,
+  "cards": [
+   [
+    "Qual a diferença essencial entre fusão e incorporação?",
+    "Na fusão, todas as sociedades se extinguem para formar uma nova; na incorporação, a incorporadora subsiste e absorve as demais."
+   ],
+   [
+    "É válida a cláusula do contrato social que exclui um sócio de participar dos prejuízos?",
+    "Não. É nula a estipulação que exclua qualquer sócio de participar dos lucros e das perdas (cláusula leonina)."
+   ],
+   [
+    "Pelo Código Civil, o nome empresarial pode ser vendido junto com o estabelecimento?",
+    "Não, o nome é inalienável. O adquirente do estabelecimento, se o contrato permitir, pode usar o nome do alienante precedido do seu, com a qualificação de sucessor."
+   ],
+   [
+    "Pelo Código Civil, em quais regimes de bens os cônjuges não podem contratar sociedade entre si ou com terceiros?",
+    "Na comunhão universal de bens e na separação obrigatória."
+   ],
+   [
+    "Quais as duas categorias de sócios da comandita simples e como cada uma responde?",
+    "Comanditados, pessoas físicas, respondem solidária e ilimitadamente; comanditários obrigam-se somente pelo valor de sua quota."
+   ],
+   [
+    "Na omissão do contrato, como o sócio de limitada pode ceder suas quotas?",
+    "Livremente a outro sócio; a estranho, se não houver oposição de titulares de mais de um quarto do capital social."
+   ],
+   [
+    "Pela Lei 9.279/1996, qual a vigência do registro de desenho industrial?",
+    "10 anos contados do depósito, prorrogáveis por 3 períodos sucessivos de 5 anos cada, no máximo 25 anos."
+   ],
+   [
+    "Quem já foi falido pode requerer recuperação judicial?",
+    "Sim, desde que as responsabilidades da falência tenham sido declaradas extintas por sentença transitada em julgado."
+   ],
+   [
+    "O aval parcial é admitido no cheque?",
+    "Sim. A Lei do Cheque permite aval no todo ou em parte, prestado por terceiro, exceto o sacado. A vedação do aval parcial do Código Civil não se aplica, pois a lei especial prevalece."
+   ],
+   [
+    "O vendedor que entregou mercadoria a crédito ao devedor pouco antes da falência pode pedir restituição?",
+    "Sim, se entregue nos 15 dias anteriores ao requerimento da falência e ainda não alienada."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito Previdenciário",
+  "total": 407,
+  "cards": [
+   [
+    "Entre saúde, previdência e assistência social, qual exige contribuição para o acesso às prestações?",
+    "Somente a previdência social. A saúde é direito de todos, e a assistência é prestada a quem dela necessitar, ambas sem exigência de contribuição."
+   ],
+   [
+    "No princípio que protege as populações urbanas e rurais, o que significam \"uniformidade\" e \"equivalência\"?",
+    "Uniformidade é oferecer o mesmo rol de benefícios e serviços. Equivalência é adotar os mesmos critérios de valor e qualidade, sem exigir valores idênticos."
+   ],
+   [
+    "Durante o período de graça, sem contribuir, o segurado conserva quais direitos perante a Previdência Social?",
+    "Todos. Se ficar incapaz nesse período, por exemplo, pode obter benefício por incapacidade, cumpridos os demais requisitos."
+   ],
+   [
+    "Um idoso que cumpre os requisitos do BPC vive em instituição de longa permanência. O acolhimento impede o benefício?",
+    "Não. O acolhimento em instituição de longa permanência não prejudica o direito ao BPC do idoso nem da pessoa com deficiência."
+   ],
+   [
+    "Qual é o limite mínimo do salário de contribuição do contribuinte individual e do segurado facultativo?",
+    "O salário mínimo em seu valor mensal. Para eles não se usa o piso da categoria nem o valor diário ou horário."
+   ],
+   [
+    "Em regra, em quais situações a pensão por morte do cônjuge ou companheiro dura apenas 4 meses?",
+    "Quando o segurado não tinha vertido 18 contribuições mensais ou quando o casamento ou a união estável começou menos de 2 anos antes do óbito."
+   ],
+   [
+    "Em quais situações são prestados os benefícios eventuais da LOAS?",
+    "Em virtude de nascimento, morte, vulnerabilidade temporária e calamidade pública. São provisões suplementares e provisórias."
+   ],
+   [
+    "Quanto ao uso de embarcação, quando o pescador pode ser considerado artesanal e, assim, segurado especial?",
+    "Quando não utiliza embarcação ou utiliza embarcação de pequeno porte, fazendo da pesca a profissão habitual ou o principal meio de vida."
+   ],
+   [
+    "Servidor ocupa cargo efetivo em Município que não tem regime próprio de previdência. Como ele se enquadra no RGPS?",
+    "Como segurado empregado. O servidor efetivo só fica fora do RGPS quando está amparado por regime próprio."
+   ],
+   [
+    "Como se calculam os juros de mora da contribuição previdenciária paga em atraso?",
+    "Pela taxa Selic acumulada a partir do mês seguinte ao do vencimento até o mês anterior ao do pagamento, mais 1% no mês do pagamento."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito Aduaneiro",
+  "total": 406,
+  "cards": [
+   [
+    "Pelo Regulamento Aduaneiro, quais são os três documentos básicos que instruem a declaração de importação?",
+    "O conhecimento de carga ou equivalente, a fatura comercial e o comprovante de pagamento dos tributos, se exigível."
+   ],
+   [
+    "Um viajante traz do exterior uma motocicleta para uso próprio. Ela pode entrar como bagagem?",
+    "Não. Veículos automotores em geral, motocicletas, aeronaves e embarcações de todo tipo estão excluídos do conceito de bagagem."
+   ],
+   [
+    "Além do importador, quem são os contribuintes do imposto de importação segundo o Decreto-Lei 37/1966?",
+    "O destinatário de remessa postal internacional indicado pelo remetente e o adquirente de mercadoria entrepostada."
+   ],
+   [
+    "Se o manifesto de carga divergir do conhecimento de carga, qual dos dois prevalece?",
+    "O conhecimento. A correção do manifesto pode ser feita de ofício."
+   ],
+   [
+    "Que três aspectos são comparados para considerar um produto nacional similar ao estrangeiro?",
+    "Qualidade equivalente com especificações adequadas, preço não superior ao custo de importação e prazo de entrega normal ou corrente."
+   ],
+   [
+    "O perdimento por interposição fraudulenta de terceiros só existe na importação?",
+    "Não. Aplica-se a mercadorias estrangeiras ou nacionais, na importação ou na exportação."
+   ],
+   [
+    "O infrator pagou a multa aduaneira. Isso o dispensa de pagar os tributos devidos na operação?",
+    "Não. A aplicação e o cumprimento da penalidade não afastam a cobrança dos tributos nem as penas da legislação criminal para o mesmo fato."
+   ],
+   [
+    "A saída de mala consular do País exige despacho de exportação?",
+    "Não. A saída de mala diplomática ou consular é dispensada de despacho de exportação."
+   ],
+   [
+    "Um contêiner estrangeiro entra no País. A admissão temporária desse contêiner precisa ser concedida caso a caso?",
+    "Não. A entrada e a saída de unidades de carga são livres, e o regime se aplica automaticamente."
+   ],
+   [
+    "Os juros do financiamento da compra podem ficar fora do valor aduaneiro mesmo quando quem financia é o próprio vendedor?",
+    "Sim. A exclusão independe de quem concede o financiamento, desde que cumpridos os requisitos, como juros destacados do preço e contrato escrito."
+   ]
+  ]
+ },
+ {
+  "nome": "Ciência de Dados e Inteligência Artificial",
+  "total": 398,
+  "cards": [
+   [
+    "Qual é a diferença entre WHERE e HAVING na SQL?",
+    "O WHERE filtra linhas antes do agrupamento. O HAVING filtra grupos depois dele e pode usar funções como SUM e COUNT."
+   ],
+   [
+    "ETL e ELT: em que momento cada um transforma os dados?",
+    "O ETL transforma antes de carregar no destino. O ELT carrega os dados brutos primeiro e os transforma dentro do próprio destino."
+   ],
+   [
+    "No Git, qual é a diferença entre git add e git commit?",
+    "O git add coloca as alterações na área de preparação (staging). O git commit grava no histórico local o que está preparado."
+   ],
+   [
+    "Em Python, qual é o resultado de '3' * 2 e de int('3') * 2?",
+    "'33' e 6. Texto multiplicado por inteiro é repetido; depois da conversão com int, a conta é numérica."
+   ],
+   [
+    "Um coeficiente de correlação de Pearson igual a zero garante que não há relação entre duas variáveis?",
+    "Não. Ele indica ausência de relação linear. Ainda pode haver uma relação não linear, como uma curva em U."
+   ],
+   [
+    "Em OLAP, passar da arrecadação anual para a mensal é drill-down ou roll-up?",
+    "Drill-down, pois aumenta o nível de detalhe. O roll-up faz o caminho inverso e resume os dados."
+   ],
+   [
+    "Pela LGPD, uma base \"anonimizada\" cujo processo pode ser revertido com esforços razoáveis fica fora da lei?",
+    "Não. Nesse caso, os dados são considerados dados pessoais, e a LGPD se aplica."
+   ],
+   [
+    "NoSQL significa que é proibido usar SQL?",
+    "Não. A sigla costuma ser lida como \"Not Only SQL\" (não apenas SQL). Alguns bancos NoSQL até oferecem linguagens parecidas com a SQL."
+   ],
+   [
+    "SEMMA e CRISP-DM: qual deles tem uma fase própria para entender o negócio?",
+    "O CRISP-DM. O SEMMA começa pela amostragem e se concentra nas etapas técnicas da mineração de dados."
+   ],
+   [
+    "Um modelo acerta 95% dos casos no total. Por que isso não basta para afirmar que ele é justo?",
+    "Porque a média pode esconder muitos erros em um grupo pequeno. É preciso comparar as métricas, como a taxa de falsos positivos, entre os grupos."
+   ]
+  ]
+ },
+ {
+  "nome": "Legislação Penal Especial",
+  "total": 397,
+  "cards": [
+   [
+    "Por que se diz que, desde a Lei 12.683/2012, a lei brasileira de lavagem é de terceira geração?",
+    "Porque deixou de ter rol taxativo de crimes antecedentes: qualquer infração penal que gere bens, direitos ou valores pode anteceder a lavagem."
+   ],
+   [
+    "Os prazos do inquérito na Lei de Drogas podem ser ampliados? Por quem?",
+    "Sim. O juiz pode duplicá-los, ouvido o Ministério Público, mediante pedido justificado da autoridade de polícia judiciária."
+   ],
+   [
+    "Por que é possível prender em flagrante, a qualquer tempo, quem tem droga em depósito em casa para venda?",
+    "Porque nas modalidades ter em depósito, guardar, transportar e trazer consigo o tráfico é crime permanente, e a consumação se prolonga enquanto dura a conduta."
+   ],
+   [
+    "Onde o certificado de registro de arma de fogo permite ao proprietário manter a arma?",
+    "Só no interior da residência ou domicílio, ou dependência deles, ou no local de trabalho se ele for o titular ou responsável legal do estabelecimento. Registro não autoriza porte."
+   ],
+   [
+    "Segundo o art. 15 do Estatuto do Desarmamento, em que lugares o disparo de arma de fogo é crime?",
+    "Em lugar habitado ou em suas adjacências, em via pública ou em direção a ela."
+   ],
+   [
+    "Um homem descumpre medida protetiva da Lei Maria da Penha deferida por juiz com competência cível. Há crime?",
+    "Sim. O crime de descumprimento não depende da competência civil ou criminal do juiz que deferiu a medida."
+   ],
+   [
+    "Membros do Poder Legislativo e dos tribunais de contas podem cometer abuso de autoridade?",
+    "Sim. A Lei 13.869/2019 inclui ambos expressamente entre os possíveis sujeitos ativos, ao lado de membros do Executivo, do Judiciário e do Ministério Público."
+   ],
+   [
+    "Qual a diferença essencial entre a injúria racial (art. 2º-A) e o crime do art. 20 da Lei 7.716/1989?",
+    "A injúria racial ofende a dignidade ou o decoro de pessoa determinada; o art. 20 pune praticar, induzir ou incitar discriminação ou preconceito contra a coletividade ou grupo."
+   ],
+   [
+    "Em que ordem se manifestam o réu delatado e o réu colaborador no processo?",
+    "O delatado deve ter a oportunidade de se manifestar após o fim do prazo concedido ao réu que o delatou, em todas as fases."
+   ],
+   [
+    "Que documento a Lei 12.850/2013 exige ao término da diligência de ação controlada?",
+    "Um auto circunstanciado acerca da ação controlada."
+   ]
+  ]
+ },
+ {
+  "nome": "Legislação Educacional (LDB)",
+  "total": 388,
+  "cards": [
+   [
+    "Na avaliação do aluno, o que deve prevalecer segundo a LDB: os resultados ao longo do período ou os da prova final?",
+    "Os resultados ao longo do período. Também prevalecem os aspectos qualitativos sobre os quantitativos."
+   ],
+   [
+    "O pai não convive com o filho. A escola deve informá-lo sobre a frequência e o rendimento do aluno?",
+    "Sim. A LDB manda informar pai e mãe, conviventes ou não com os filhos, e, se for o caso, os responsáveis legais."
+   ],
+   [
+    "Quais são as três categorias administrativas das instituições de ensino na LDB?",
+    "Públicas, privadas e comunitárias. Confessional e filantrópica não são categorias: são qualificação ou certificação possíveis para as privadas e as comunitárias."
+   ],
+   [
+    "Na LDB, quem cumpre e quem vela pelo cumprimento do plano de trabalho docente?",
+    "O docente elabora e cumpre o plano. O estabelecimento de ensino vela pelo cumprimento do plano de cada docente."
+   ],
+   [
+    "Em que etapas a educação digital, com computação, programação e robótica, é componente curricular?",
+    "No ensino fundamental e no ensino médio."
+   ],
+   [
+    "A LDB obriga as escolas de ensino fundamental a adotar a progressão continuada?",
+    "Não. As escolas com progressão regular por série podem adotá-la, sem prejuízo da avaliação do processo de ensino-aprendizagem."
+   ],
+   [
+    "Uma adolescente sem escolarização anterior comprovada pode ser matriculada no 7º ano?",
+    "Sim, se a avaliação feita pela escola indicar que seu grau de desenvolvimento e experiência é adequado a essa etapa, conforme a regulamentação do sistema de ensino."
+   ],
+   [
+    "A prefeitura repassou subvenção a um clube desportivo. A despesa conta como MDE?",
+    "Não. A subvenção a instituições públicas ou privadas de caráter assistencial, desportivo ou cultural não é despesa de manutenção e desenvolvimento do ensino."
+   ],
+   [
+    "A autorização e o reconhecimento de cursos e o credenciamento de instituições superiores valem por prazo indeterminado?",
+    "Não. Têm prazos limitados e são renovados periodicamente, após processo regular de avaliação."
+   ],
+   [
+    "No magistério superior, o que pode suprir a falta de título acadêmico, segundo a LDB?",
+    "O notório saber, reconhecido por universidade com curso de doutorado em área afim."
+   ]
+  ]
+ },
+ {
+  "nome": "Matemática",
+  "total": 387,
+  "cards": [
+   [
+    "Quantos centímetros quadrados há em 1 m²?",
+    "10.000 cm². Como 1 m = 100 cm, em área o fator se eleva ao quadrado: 100 x 100."
+   ],
+   [
+    "Na proporção 3/x = 9/12, quanto vale x?",
+    "4. Pela propriedade fundamental, 9x = 3 x 12 = 36, logo x = 4."
+   ],
+   [
+    "Dividindo R$ 900 em partes diretamente proporcionais a 2, 3 e 4, quanto cabe a cada parte?",
+    "R$ 200, R$ 300 e R$ 400. São 9 partes de R$ 100 (900 / 9), multiplicadas por 2, 3 e 4."
+   ],
+   [
+    "Quais são as raízes de x² - 9 = 0?",
+    "3 e -3. Basta isolar: x² = 9, logo x = ±3; não é preciso Bhaskara."
+   ],
+   [
+    "Uma escada de 10 m está apoiada numa parede, com o pé a 6 m dela. A que altura a escada toca a parede?",
+    "8 m. Por Pitágoras, 10² - 6² = 64, e √64 = 8 (múltiplo da terna 3, 4, 5)."
+   ],
+   [
+    "Retirando ao acaso uma carta de um baralho comum de 52 cartas, qual a probabilidade de ser um ás?",
+    "4 ases em 52 cartas: 4/52 = 1/13."
+   ],
+   [
+    "(a - b)² é igual a a² - b²?",
+    "Não. (a - b)² = a² - 2ab + b². A expressão a² - b² é a diferença de quadrados, que vale (a + b)(a - b)."
+   ],
+   [
+    "Usando só os dígitos de 1 a 5, com repetição liberada, quantos números pares de três dígitos existem?",
+    "5 × 5 × 2 = 50. Comece pela restrição: a unidade só pode ser 2 ou 4."
+   ],
+   [
+    "Qual é a lei da função afim cujo gráfico passa por (1, 3) e (3, 7)?",
+    "f(x) = 2x + 1. a = (7 - 3)/(3 - 1) = 2; com o ponto (1, 3): 3 = 2 + b, b = 1."
+   ],
+   [
+    "Um carro vai a 60 km/h e volta pelo mesmo caminho a 40 km/h. Qual a velocidade média no trajeto todo?",
+    "48 km/h, e não 50. O tempo é maior na volta; a média é 2 / (1/60 + 1/40) = 48 (média harmônica)."
+   ]
+  ]
+ },
+ {
+  "nome": "Administração Geral",
+  "total": 354,
+  "cards": [
+   [
+    "Na análise SWOT, quais fatores pertencem ao ambiente interno e quais pertencem ao externo?",
+    "Internos: forças e fraquezas. Externos: oportunidades e ameaças."
+   ],
+   [
+    "Quais são as quatro etapas do processo de controle, em ordem?",
+    "Estabelecer padrões, medir o desempenho, comparar o desempenho com o padrão e adotar ação corretiva, se necessária."
+   ],
+   [
+    "Qual é a ideia central da Teoria da Contingência?",
+    "Não existe uma única melhor maneira de administrar ou organizar: tudo depende. A estrutura e as técnicas adequadas variam conforme a situação, sobretudo o ambiente e a tecnologia."
+   ],
+   [
+    "Quais são as três estratégias competitivas genéricas de Porter?",
+    "Liderança em custo, diferenciação e enfoque (ou foco)."
+   ],
+   [
+    "No plano de ação 5W2H, o que representam os dois H?",
+    "How (como será feito) e how much (quanto vai custar). Os cinco W são: o quê, por quê, onde, quando e quem."
+   ],
+   [
+    "Quais são as sete ferramentas clássicas da qualidade, na lista mais difundida?",
+    "Fluxograma, folha de verificação, diagrama de Pareto, diagrama de Ishikawa, histograma, diagrama de dispersão e gráfico (carta) de controle."
+   ],
+   [
+    "Quais são as três categorias em que Mintzberg agrupa os dez papéis do administrador?",
+    "Interpessoais (símbolo, líder, ligação), informacionais (monitor, disseminador, porta-voz) e decisórios (empreendedor, solucionador de distúrbios, alocador de recursos, negociador)."
+   ],
+   [
+    "No modelo de Hersey e Blanchard, qual é a intensidade de tarefa e de relacionamento no estilo delegar?",
+    "Baixa nas duas dimensões, pois o liderado tem capacidade e disposição para conduzir o trabalho sozinho."
+   ],
+   [
+    "O que é o caminho crítico de um projeto?",
+    "A sequência de atividades de maior duração total na rede. Ela determina o menor prazo possível para concluir o projeto."
+   ],
+   [
+    "No BPMN, qual é a diferença entre o gateway exclusivo e o paralelo na divisão do fluxo?",
+    "No exclusivo (X), só um dos caminhos é seguido, conforme a condição. No paralelo (+), todos os caminhos são seguidos, sem avaliar condição."
+   ]
+  ]
+ },
+ {
+  "nome": "Administração Financeira e Orçamentária",
+  "total": 352,
+  "cards": [
+   [
+    "Quais áreas de atuação são atendidas pelo orçamento da seguridade social?",
+    "Saúde, previdência social e assistência social. Educação, por exemplo, fica fora da seguridade."
+   ],
+   [
+    "Por que se diz que a LDO é o elo entre o PPA e a LOA?",
+    "Porque seleciona, a partir do planejamento de médio prazo do PPA, as metas e prioridades que orientarão a elaboração da LOA."
+   ],
+   [
+    "O ciclo orçamentário coincide com o exercício financeiro?",
+    "Não. O exercício coincide com o ano civil, enquanto o ciclo é mais longo: começa antes, na elaboração da proposta, e termina depois, na avaliação e no controle."
+   ],
+   [
+    "Até quando o Presidente deve enviar ao Congresso o projeto do PPA?",
+    "Até quatro meses antes do encerramento do primeiro exercício financeiro do mandato, ou seja, até 31 de agosto do primeiro ano."
+   ],
+   [
+    "Para quais créditos adicionais a indicação da fonte de recursos é dispensada?",
+    "Só para os extraordinários, que também dispensam autorização legislativa prévia. Suplementares e especiais exigem as duas coisas."
+   ],
+   [
+    "A construção de uma escola e, depois, o seu funcionamento anual são que tipos de ação orçamentária?",
+    "A construção é projeto, pois termina e gera um produto novo. O funcionamento é atividade, pois é contínuo."
+   ],
+   [
+    "O que é a reserva de contingência na LOA?",
+    "É uma dotação global, sem destinação específica a órgão, programa ou natureza de despesa, que serve para atender a riscos e imprevistos e como fonte para abrir créditos adicionais."
+   ],
+   [
+    "A LRF veda usar a receita da venda de bens públicos para financiar despesa corrente. Qual é a exceção?",
+    "A destinação, por lei, aos regimes de previdência social, geral e próprio dos servidores públicos."
+   ],
+   [
+    "Como a Constituição permite superar o limite da regra de ouro?",
+    "Por créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo por maioria absoluta."
+   ],
+   [
+    "Um banco controlado por um Estado pode emprestar dinheiro a esse mesmo Estado segundo a LRF?",
+    "Não. É proibida a operação de crédito entre instituição financeira estatal e o ente que a controla, quando este é o beneficiário do empréstimo."
+   ]
+  ]
+ },
+ {
+  "nome": "Segurança da Informação",
+  "total": 351,
+  "cards": [
+   [
+    "Uma pasta sincronizada com a nuvem substitui o backup?",
+    "Não. A sincronização replica também exclusões e arquivos cifrados por ransomware. Backup exige versões anteriores preservadas."
+   ],
+   [
+    "Qual é o principal problema da criptografia simétrica?",
+    "A distribuição da chave: as partes precisam combinar a chave secreta por um canal seguro antes de se comunicar."
+   ],
+   [
+    "O que é uma vulnerabilidade zero-day?",
+    "É uma falha desconhecida do fabricante ou ainda sem correção quando passa a ser explorada, de modo que os defensores tiveram zero dias para se preparar."
+   ],
+   [
+    "O que é cross-site scripting (XSS)?",
+    "É injetar script malicioso numa página confiável, que é executado no navegador de outros usuários, podendo roubar cookies de sessão ou alterar o conteúdo."
+   ],
+   [
+    "O que é RAID 0 e o que acontece se um disco falhar?",
+    "Distribui os dados em faixas entre os discos, sem redundância, ganhando desempenho. A falha de qualquer disco perde os dados do conjunto."
+   ],
+   [
+    "O que é o RTO (objetivo de tempo de recuperação)?",
+    "O tempo máximo aceitável entre a interrupção e o restabelecimento do serviço."
+   ],
+   [
+    "O mesmo servidor cadastra o fornecedor, aprova o pagamento e o executa. Que princípio de controle foi desrespeitado?",
+    "A segregação de funções, que divide etapas críticas entre pessoas diferentes para que ninguém conclua sozinho uma operação sensível."
+   ],
+   [
+    "Ocultar o SSID e filtrar endereços MAC tornam uma rede sem fio segura?",
+    "Não. O SSID oculto aparece no tráfego capturado e o MAC de um aparelho autorizado pode ser clonado. São só barreiras leves."
+   ],
+   [
+    "O que diz o princípio de Kerckhoffs?",
+    "Que a segurança de um sistema criptográfico deve depender só do sigilo da chave. O algoritmo pode ser público."
+   ],
+   [
+    "Ao tornar um leitor biométrico mais rigoroso, o que acontece com a FAR e a FRR?",
+    "A FAR cai, porque menos impostores passam, e a FRR sobe, porque mais usuários legítimos são recusados."
+   ]
+  ]
+ },
+ {
+  "nome": "Enfermagem",
+  "total": 348,
+  "cards": [
+   [
+    "Quais sinais sugerem hipoglicemia?",
+    "Sudorese fria, tremor, palidez, taquicardia, fome, ansiedade e, nos casos graves, confusão, convulsão e perda de consciência."
+   ],
+   [
+    "Quais são os três componentes clássicos da Escala de Coma de Glasgow?",
+    "Abertura ocular (1 a 4 pontos), melhor resposta verbal (1 a 5) e melhor resposta motora (1 a 6)."
+   ],
+   [
+    "Prescrição de 300 mg; a apresentação disponível é de 500 mg em 5 mL. Quantos mL aspirar?",
+    "3 mL. Regra de três: 500 mg estão para 5 mL assim como 300 mg estão para x; x = 300 x 5 / 500."
+   ],
+   [
+    "Qual sinal na pele define a lesão por pressão estágio 1?",
+    "Pele íntegra com eritema que não embranquece à pressão digital."
+   ],
+   [
+    "Quem é responsável pelo descarte do perfurocortante e quando?",
+    "O próprio profissional que o utilizou, imediatamente após o uso, no coletor próximo ao local do procedimento."
+   ],
+   [
+    "Qual medicamento é a escolha para prevenir e tratar as convulsões na pré-eclâmpsia grave e na eclâmpsia?",
+    "O sulfato de magnésio."
+   ],
+   [
+    "Como se calcula a data provável do parto (DPP) pela regra de Naegele?",
+    "Soma-se 7 ao dia da DUM e subtrai-se 3 do mês (ou soma-se 9, quando a DUM cai entre janeiro e março). Se subtrair 3 meses, o ano passa para o seguinte."
+   ],
+   [
+    "Entre a insulina regular e a NPH, qual pode ser administrada por via endovenosa?",
+    "Apenas a regular. A NPH é uma suspensão e só se aplica por via subcutânea."
+   ],
+   [
+    "Na RCP, o que fazer assim que o desfibrilador externo automático (DEA) chega?",
+    "Ligá-lo e seguir os comandos de voz, colando as pás no tórax desnudo e seco. Ninguém deve tocar a vítima durante a análise e o choque, e as compressões são retomadas logo após o choque."
+   ],
+   [
+    "Pela Lei 7.498/1986, técnico e auxiliar de enfermagem podem atuar em instituição de saúde sem supervisão de Enfermeiro?",
+    "Não. Em instituições de saúde, públicas e privadas, e em programas de saúde, suas atividades só podem ser desempenhadas sob orientação e supervisão de Enfermeiro."
+   ]
+  ]
+ },
+ {
+  "nome": "Mercado Financeiro e de Capitais",
+  "total": 345,
+  "cards": [
+   [
+    "Um investidor afirma que seu CRA está protegido pelo FGC, como um CDB. Ele está certo?",
+    "Não. CRI, CRA e debêntures não são cobertos pelo FGC; o risco de crédito é do emissor e do lastro."
+   ],
+   [
+    "Qual a diferença entre o Tesouro Prefixado (LTN) e o Tesouro Prefixado com juros semestrais (NTN-F)?",
+    "Ambos têm taxa fixada na compra. A LTN paga tudo no vencimento, sem cupom; a NTN-F paga cupons de juros semestrais e o principal no vencimento."
+   ],
+   [
+    "Quem emite o CRI e o CRA e qual é o lastro de cada um?",
+    "São emitidos por companhias securitizadoras. O CRI tem lastro em créditos imobiliários; o CRA, em direitos creditórios do agronegócio."
+   ],
+   [
+    "Qual a diferença entre opção americana e opção europeia?",
+    "A opção americana pode ser exercida a qualquer momento até o vencimento. A europeia só pode ser exercida na data de vencimento."
+   ],
+   [
+    "O que significa a B3 atuar como contraparte central nas operações de bolsa?",
+    "Ela se interpõe entre compradores e vendedores, tornando-se compradora de todo vendedor e vendedora de todo comprador, e garante a liquidação mesmo se uma parte falhar."
+   ],
+   [
+    "No aluguel de ações, o que ganham o doador e o tomador?",
+    "O doador empresta suas ações e recebe uma taxa de remuneração. O tomador obtém as ações por um prazo, em geral para vender a descoberto ou cumprir entrega, e depois as devolve."
+   ],
+   [
+    "O acionista que não quer subscrever o aumento de capital pode transferir seu direito de preferência?",
+    "Sim. A Lei 6.404 permite que o acionista ceda seu direito de preferência."
+   ],
+   [
+    "O que são partes beneficiárias?",
+    "Títulos negociáveis, sem valor nominal e estranhos ao capital social, que dão direito de crédito eventual de participação nos lucros anuais."
+   ],
+   [
+    "Quem delibera a emissão de bônus de subscrição?",
+    "A assembleia geral, se o estatuto não atribuir a competência ao conselho de administração."
+   ],
+   [
+    "O que deve fazer o administrador com interesse conflitante com o da companhia em uma operação?",
+    "Abster-se de intervir na operação e na deliberação dos demais, informá-los do impedimento e fazer constar em ata a natureza e a extensão do seu interesse."
+   ]
+  ]
+ },
+ {
+  "nome": "Administração de Recursos Materiais e Patrimoniais",
+  "total": 345,
+  "cards": [
+   [
+    "Qual é a finalidade central da gestão de materiais?",
+    "Assegurar disponibilidade do material adequado, na quantidade, qualidade, momento e local necessários, com custo total compatível."
+   ],
+   [
+    "Qual variável tradicionalmente fundamenta a curva ABC de estoques?",
+    "O valor de consumo em determinado período, usualmente quantidade consumida multiplicada pelo custo unitário."
+   ],
+   [
+    "O que é inventário físico de materiais?",
+    "Contagem ou verificação física de itens para confrontar a existência e quantidade com os registros."
+   ],
+   [
+    "Entraram 50 unidades a R$ 8 e depois 70 a R$ 11. Uma saída de 90 ocorre após as entradas. Qual seu custo pelo PEPS?",
+    "R$ 840. Pelo PEPS, saem primeiro as 50 unidades a R$ 8 e depois 40 a R$ 11."
+   ],
+   [
+    "Qual é o risco de depender de um único fornecedor?",
+    "Maior exposição a falhas, interrupções, perda de capacidade negocial ou mudanças nas condições de fornecimento."
+   ],
+   [
+    "O que caracteriza endereçamento fixo?",
+    "Cada item possui localização previamente definida, mesmo quando não há unidades naquele endereço."
+   ],
+   [
+    "O que é rastreabilidade de materiais?",
+    "Capacidade de reconstruir a origem, movimentações, localização e destino de um item ou lote."
+   ],
+   [
+    "Qual é uma vantagem da descentralização de compras?",
+    "Proximidade da necessidade local e maior agilidade de resposta."
+   ],
+   [
+    "Inventário de 200 códigos encontrou 12 divergentes. Considerando correspondência exata, qual a acuracidade por código?",
+    "94%. Códigos sem divergência ÷ total conferido × 100."
+   ],
+   [
+    "O que é estoque gerenciado pelo fornecedor (VMI)?",
+    "Arranjo em que o fornecedor monitora o estoque do cliente e decide a reposição, com base em dados e parâmetros acordados."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito do Consumidor",
+  "total": 344,
+  "cards": [
+   [
+    "Como o CDC define produto?",
+    "Qualquer bem, móvel ou imóvel, material ou imaterial."
+   ],
+   [
+    "Qual o prazo prescricional da pretensão de reparação por fato do produto ou do serviço e quando ele começa?",
+    "Cinco anos, contados do conhecimento do dano e de sua autoria."
+   ],
+   [
+    "A garantia legal de adequação do produto depende de termo escrito?",
+    "Não. Independe de termo expresso, e é vedada a exoneração contratual do fornecedor."
+   ],
+   [
+    "O consumidor pode quitar antecipadamente um financiamento?",
+    "Sim, total ou parcialmente, com redução proporcional dos juros e demais acréscimos."
+   ],
+   [
+    "Uma loja pode recusar vender a quem se dispõe a pagar à vista?",
+    "Não. É abusivo recusar a venda ou a prestação a quem se disponha a adquiri-los mediante pronto pagamento, ressalvada a intermediação regulada em lei especial."
+   ],
+   [
+    "O que deve discriminar o orçamento prévio do art. 40 do CDC?",
+    "O valor da mão de obra, dos materiais e equipamentos, as condições de pagamento e as datas de início e término dos serviços."
+   ],
+   [
+    "Quem paga os anúncios de recall previstos no art. 10 do CDC e onde são veiculados?",
+    "O fornecedor, às suas expensas, na imprensa, no rádio e na televisão."
+   ],
+   [
+    "Encontrada inexatidão no cadastro, o que deve ocorrer e em que prazo?",
+    "A correção imediata, e o arquivista deve, em cinco dias úteis, comunicar a alteração aos eventuais destinatários das informações incorretas."
+   ],
+   [
+    "A sociedade coligada responde automaticamente pelas obrigações de consumo da outra sociedade?",
+    "Não. As sociedades coligadas só respondem por culpa."
+   ],
+   [
+    "Que dívidas ficam excluídas do processo de repactuação do art. 104-A?",
+    "As de contratos celebrados dolosamente sem propósito de pagar e as de crédito com garantia real, de financiamentos imobiliários e de crédito rural."
+   ]
+  ]
+ },
+ {
+  "nome": "Auditoria",
+  "total": 344,
+  "cards": [
+   [
+    "Quais são os três tipos de opinião modificada do auditor independente?",
+    "Opinião com ressalva, opinião adversa e abstenção de opinião."
+   ],
+   [
+    "Quem tem a principal responsabilidade por prevenir e detectar fraudes em uma entidade?",
+    "Os responsáveis pela governança e a administração. O auditor independente busca segurança razoável de que as demonstrações não contêm distorção relevante, causada por fraude ou erro."
+   ],
+   [
+    "O que a segregação de funções procura evitar?",
+    "Que a mesma pessoa controle todas as fases de uma operação e possa cometer e ocultar erro ou fraude. Por isso se separam autorização, execução, registro e custódia de ativos."
+   ],
+   [
+    "Ter ceticismo profissional significa presumir que a administração é desonesta?",
+    "Não. O auditor não presume desonestidade, mas também não presume honestidade inquestionável. Ele avalia criticamente as evidências."
+   ],
+   [
+    "Quando o auditor independente alcança asseguração razoável?",
+    "Quando obtém evidência apropriada e suficiente para reduzir o risco de auditoria a um nível aceitavelmente baixo."
+   ],
+   [
+    "O que é confirmação externa em auditoria?",
+    "É a evidência obtida como resposta por escrito de um terceiro diretamente ao auditor, em papel, meio eletrônico ou outro meio. Também é chamada de circularização."
+   ],
+   [
+    "Em auditoria, o que é risco de amostragem?",
+    "É o risco de a conclusão do auditor, com base na amostra, ser diferente da que ele teria se aplicasse o mesmo procedimento à população inteira."
+   ],
+   [
+    "A opinião do auditor sobre as demonstrações contábeis abrange o relatório da administração incluído no relatório anual?",
+    "Não. Ele é classificado como outras informações. O auditor deve lê-lo, mas não expressa opinião sobre ele."
+   ],
+   [
+    "O auditor interno pode ser empregado da entidade que audita? E o auditor independente?",
+    "O interno pode ser empregado, embora a função também possa ser terceirizada. O independente não pode: o vínculo de emprego compromete sua independência."
+   ],
+   [
+    "O que o auditor deve fazer se não puder eliminar uma ameaça à independência nem reduzi-la a nível aceitável?",
+    "Recusar ou encerrar o trabalho de auditoria. Divulgar a ameaça no relatório não resolve a falta de independência."
+   ]
+  ]
+ },
+ {
+  "nome": "Medicina Legal",
+  "total": 323,
+  "cards": [
+   [
+    "Em medicina legal, o que é o corpo de delito?",
+    "É o conjunto dos vestígios materiais deixados pela infração penal. O exame de corpo de delito é a perícia feita sobre esses vestígios."
+   ],
+   [
+    "Pelo CPP, quantas etapas tem a cadeia de custódia e quais são a primeira e a última?",
+    "São dez etapas, começando pelo reconhecimento e terminando no descarte."
+   ],
+   [
+    "O que distingue a identificação médico-legal da judiciária ou policial?",
+    "A médico-legal exige conhecimentos médicos, como espécie, sexo, idade e estatura; a judiciária usa técnicas sem formação médica, como datiloscopia e fotografia."
+   ],
+   [
+    "Na classificação médico-legal das lesões corporais do art. 129 do CP, como se chega à lesão leve?",
+    "Por exclusão: é a ofensa à integridade corporal ou à saúde que não produz nenhum dos resultados dos §§ 1º, 2º e 3º."
+   ],
+   [
+    "Por que o etilômetro analisa o ar alveolar, e não o ar da boca?",
+    "O ar alveolar troca gases com o sangue, refletindo a concentração sanguínea de álcool; resíduo bucal distorce a medida."
+   ],
+   [
+    "Qual o principal efeito sucessório da comoriência?",
+    "Como se presume que morreram ao mesmo tempo, os comorientes não herdam um do outro; cada herança segue para os próprios sucessores."
+   ],
+   [
+    "Quais elementos estimam melhor a idade de crianças e adolescentes?",
+    "Os pontos de ossificação e a fusão das epífises, além da cronologia de erupção dentária."
+   ],
+   [
+    "O perito que assinou o laudo de constatação fica impedido de elaborar o laudo definitivo?",
+    "Não. A Lei 11.343/2006 permite que ele participe da elaboração do laudo definitivo."
+   ],
+   [
+    "Pela Lei 12.037/2009, o que os bancos de perfis genéticos não podem revelar?",
+    "Traços somáticos ou comportamentais das pessoas, exceto a determinação genética de gênero."
+   ],
+   [
+    "Qual a diferença entre gás asfixiante simples e gás tóxico?",
+    "O gás asfixiante simples, como nitrogênio ou metano, apenas substitui o oxigênio do ar. O tóxico, como o monóxido de carbono, age quimicamente no organismo."
+   ]
+  ]
+ },
+ {
+  "nome": "Serviço Social",
+  "total": 311,
+  "cards": [
+   [
+    "Quais são as três dimensões da competência profissional do assistente social?",
+    "Teórico-metodológica, ético-política e técnico-operativa."
+   ],
+   [
+    "Segundo Netto, quais são as três direções do processo de renovação do Serviço Social no Brasil?",
+    "Perspectiva modernizadora, reatualização do conservadorismo e intenção de ruptura."
+   ],
+   [
+    "Quais são as duas funções próprias do Cras na proteção social básica?",
+    "A gestão territorial da rede socioassistencial de proteção básica e a oferta do Paif."
+   ],
+   [
+    "Em qual unidade a Tipificação determina a oferta do Paefi?",
+    "No Creas. Assim como o Paif é exclusivo do Cras, o Paefi é ofertado no Creas."
+   ],
+   [
+    "Quais encíclicas papais fundamentaram a doutrina social da Igreja que inspirou o Serviço Social nascente?",
+    "A Rerum Novarum (1891) e a Quadragesimo Anno (1931), que propunham a harmonia entre capital e trabalho sob orientação cristã."
+   ],
+   [
+    "Como o Código de Ética do Assistente Social de 1993 garante o pluralismo?",
+    "Pelo respeito às correntes profissionais democráticas existentes e suas expressões teóricas, com compromisso de constante aprimoramento intelectual."
+   ],
+   [
+    "Qual papel o CFESS exerce nos processos éticos, segundo a Lei 8.662/1993?",
+    "Funciona como Tribunal Superior de Ética Profissional e julga, em última instância, os recursos contra sanções impostas pelos CRESS."
+   ],
+   [
+    "O que significa a autonomia relativa do assistente social, segundo Iamamoto?",
+    "O profissional tem certa liberdade na condução do trabalho, sustentada pela formação e pela regulamentação, mas limitada pelas condições impostas pelo empregador."
+   ],
+   [
+    "A assistente social pode publicar em seu nome um estudo elaborado por estagiária sob sua orientação?",
+    "Não. O Código de Ética veda assinar ou publicar em seu nome trabalhos de terceiros, mesmo que executados sob sua orientação."
+   ],
+   [
+    "Segundo Netto, em que estágio do capitalismo se dá a profissionalização do Serviço Social?",
+    "No capitalismo monopolista, quando o Estado passa a intervir de forma sistemática nas expressões da questão social por meio de políticas sociais."
+   ]
+  ]
+ },
+ {
+  "nome": "Estatuto da Criança e do Adolescente (ECA) - Lei nº 8.069 de 1990",
+  "total": 302,
+  "cards": [
+   [
+    "Pelo ECA, o Conselho Tutelar pode julgar conflitos envolvendo crianças e adolescentes?",
+    "Não. É órgão não jurisdicional; sua função é zelar pelo cumprimento dos direitos, e a jurisdição cabe à Justiça da Infância e da Juventude."
+   ],
+   [
+    "Após a Lei 13.824/2019, o conselheiro tutelar pode ser reconduzido apenas uma vez?",
+    "Não. O ECA permite a recondução por novos processos de escolha, sem limitar a uma única vez."
+   ],
+   [
+    "O diretor de escola deve comunicar faltas injustificadas reiteradas ao Conselho Tutelar de imediato?",
+    "Não de imediato. A reiteração de faltas e a evasão escolar são comunicadas depois de esgotados os recursos escolares."
+   ],
+   [
+    "Além do noturno, que trabalhos o ECA veda ao adolescente empregado ou aprendiz?",
+    "Trabalho perigoso, insalubre ou penoso; em locais prejudiciais à sua formação e desenvolvimento; e em horários e locais que impeçam a frequência à escola."
+   ],
+   [
+    "Pelo ECA, qual lei estabelece o processo de escolha do Conselho Tutelar, quem o conduz e quem o fiscaliza?",
+    "Lei municipal o estabelece; é realizado sob responsabilidade do Conselho Municipal dos Direitos da Criança e do Adolescente, com fiscalização do Ministério Público."
+   ],
+   [
+    "Adolescente desacompanhado pode se hospedar em hotel ou pensão segundo o ECA?",
+    "Só se autorizado ou acompanhado pelos pais ou responsável; fora disso, a hospedagem é proibida."
+   ],
+   [
+    "Criança viaja ao exterior só com a mãe. O que o ECA exige para dispensar autorização judicial?",
+    "Autorização expressa do pai em documento com firma reconhecida."
+   ],
+   [
+    "Um aluno discorda dos critérios usados em sua avaliação. O que o ECA lhe assegura?",
+    "O direito de contestar critérios avaliativos, podendo recorrer às instâncias escolares superiores."
+   ],
+   [
+    "A remissão implica reconhecimento da responsabilidade do adolescente ou gera antecedentes?",
+    "Não necessariamente reconhece ou comprova a responsabilidade e não prevalece para efeito de antecedentes."
+   ],
+   [
+    "Quem fiscaliza as entidades de atendimento governamentais e não governamentais, segundo o ECA?",
+    "O Judiciário, o Ministério Público e os Conselhos Tutelares."
+   ]
+  ]
+ },
+ {
+  "nome": "Direitos Humanos",
+  "total": 299,
+  "cards": [
+   [
+    "Por que se diz que a Declaração Universal consagrou a indivisibilidade dos direitos humanos?",
+    "Porque reuniu, no mesmo texto e sem hierarquia, direitos civis e políticos e direitos econômicos, sociais e culturais."
+   ],
+   [
+    "Quais características a Constituição atribui ao crime de racismo?",
+    "É crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei."
+   ],
+   [
+    "Qual o valor associado aos direitos de terceira geração e quais exemplos costumam ser citados?",
+    "Fraternidade ou solidariedade. São direitos de titularidade difusa ou coletiva, como meio ambiente equilibrado, paz, desenvolvimento e autodeterminação dos povos."
+   ],
+   [
+    "Qual foi o primeiro tratado incorporado ao Brasil com equivalência de emenda constitucional pelo rito do art. 5º, §3º?",
+    "A Convenção sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo, promulgados pelo Decreto 6.949/2009."
+   ],
+   [
+    "O que são as Regras de Mandela?",
+    "A versão revista, aprovada pela Assembleia Geral da ONU em 2015, das Regras Mínimas para o Tratamento de Presos adotadas em 1955."
+   ],
+   [
+    "Qual é a única exceção que a Convenção Americana admite à proibição de prisão por dívida?",
+    "O inadimplemento de obrigação alimentar, por mandado de autoridade judiciária competente. A Convenção não prevê a prisão do depositário infiel."
+   ],
+   [
+    "A sentença da Corte Interamericana precisa ser homologada pelo STJ para produzir efeitos no Brasil?",
+    "Não. É sentença internacional, proferida por tribunal cuja jurisdição o Brasil reconheceu, e não sentença estrangeira sujeita a homologação."
+   ],
+   [
+    "Qual emenda criou a federalização dos crimes graves contra direitos humanos?",
+    "A Emenda Constitucional 45/2004, que incluiu o inciso V-A e o §5º no art. 109."
+   ],
+   [
+    "Que órgão o Conselho de Direitos Humanos da ONU substituiu em 2006, e a qual órgão é subordinado?",
+    "Substituiu a Comissão de Direitos Humanos e é órgão subsidiário da Assembleia Geral."
+   ],
+   [
+    "Na teoria dos status de Jellinek, o que é o status negativo?",
+    "É a esfera de liberdade do indivíduo em que o Estado não pode interferir, correspondendo aos direitos de defesa."
+   ]
+  ]
+ },
+ {
+  "nome": "Didática",
+  "total": 299,
+  "cards": [
+   [
+    "Na educação, qual é a diferença entre planejamento e plano?",
+    "Planejamento é o processo contínuo de refletir e decidir sobre a ação. Plano é o documento que registra essas decisões."
+   ],
+   [
+    "Para Ausubel, qual é o fator isolado que mais influencia a aprendizagem?",
+    "Aquilo que o aprendiz já sabe. Por isso o ensino deve identificar os conhecimentos prévios e partir deles."
+   ],
+   [
+    "O PPP está concluído quando é redigido e entregue à secretaria de educação?",
+    "Não. Ele é um processo permanente de reflexão e deve ser vivido, avaliado e revisto por todos os envolvidos com a escola."
+   ],
+   [
+    "O tipo de instrumento, como prova, trabalho ou observação, define a função da avaliação?",
+    "Não. A função decorre do uso do resultado: o mesmo instrumento pode ser diagnóstico, formativo ou somativo conforme sirva para mapear, ajustar ou certificar."
+   ],
+   [
+    "A BNCC é um currículo pronto, a ser aplicado igual em todas as escolas?",
+    "Não. Ela define as aprendizagens essenciais; cada rede e escola elabora seu currículo, com escolhas próprias."
+   ],
+   [
+    "O que se inverte na sala de aula invertida?",
+    "O primeiro contato com o conteúdo ocorre antes da aula, por vídeo ou leitura. O tempo em sala fica para exercícios, debates e dúvidas."
+   ],
+   [
+    "Na classificação de Libâneo, quais são as tendências da pedagogia liberal?",
+    "Tradicional, renovada progressivista, renovada não diretiva e tecnicista."
+   ],
+   [
+    "Quais são os três modos de representação do conhecimento descritos por Bruner?",
+    "Enativo (pela ação), icônico (por imagens) e simbólico (pela linguagem e por outros símbolos)."
+   ],
+   [
+    "O currículo é uma seleção neutra de conhecimentos?",
+    "Não. É uma seleção da cultura que envolve escolhas, valores e relações de poder."
+   ],
+   [
+    "Na obra de Vera Candau, o que diferencia a didática fundamental da didática instrumental?",
+    "A instrumental se limita às técnicas do como fazer, vistas como neutras. A fundamental articula as dimensões técnica, humana e político-social do ensino."
+   ]
+  ]
+ },
+ {
+  "nome": "Matemática Financeira",
+  "total": 298,
+  "cards": [
+   [
+    "Na Tabela Price, o que acontece com juros e amortização ao longo das prestações, que são constantes?",
+    "Os juros diminuem, porque o saldo cai, e a amortização aumenta na mesma medida, mantendo a prestação fixa."
+   ],
+   [
+    "R$ 20.000 rendem 2% no 1º mês e 3% no 2º, com capitalização composta. Qual o montante final?",
+    "R$ 21.012. Multiplicam-se os fatores: 20.000 x 1,02 x 1,03 = 20.000 x 1,0506."
+   ],
+   [
+    "Um capital a juros simples gerou montante de R$ 11.200 em 4 meses e de R$ 13.000 em 10 meses. Qual o capital e a taxa?",
+    "R$ 10.000 a 3% ao mês. Em 6 meses os juros subiram 1.800, logo 300 por mês; C = 11.200 - 4 x 300."
+   ],
+   [
+    "Que capital, a juros compostos de 5% ao mês, gera montante de R$ 6.615 em 2 meses?",
+    "R$ 6.000. C = 6.615/1,05² = 6.615/1,1025."
+   ],
+   [
+    "Um CDB pagou 8% brutos enquanto os preços subiram 10%. O investidor ganhou ou perdeu em termos reais, e quanto?",
+    "Cerca de -1,82%, pois 1,08/1,10 = 0,9818. O investidor perdeu poder de compra."
+   ],
+   [
+    "Qual é o total de juros pagos em um SAC de R$ 100.000, em 10 prestações mensais, a 1% ao mês?",
+    "R$ 5.500,00. Os juros formam PA de R$ 1.000 a R$ 100; a soma é PV x i x (n + 1)/2."
+   ],
+   [
+    "Qual o valor presente de 3 parcelas mensais postecipadas de R$ 1.331, a 10% ao mês?",
+    "R$ 3.310. As parcelas valem hoje 1.210, 1.100 e 1.000."
+   ],
+   [
+    "Investimento de R$ 30.000 com entradas de R$ 8.000 por ano. Qual é o payback simples?",
+    "3,75 anos, ou 3 anos e 9 meses (30.000/8.000)."
+   ],
+   [
+    "Num projeto convencional (investimento seguido de entradas), o que acontece com o VPL se a TMA aumenta?",
+    "Diminui, porque as entradas futuras são descontadas por uma taxa maior."
+   ],
+   [
+    "No desconto racional simples a 3% ao mês, com antecipação de 5 meses, o valor atual foi R$ 4.000. Qual o valor nominal?",
+    "R$ 4.600. O nominal é o valor atual capitalizado a juros simples: 4.000 × 1,15."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito Eleitoral",
+  "total": 297,
+  "cards": [
+   [
+    "Quais são os órgãos da Justiça Eleitoral segundo a Constituição Federal?",
+    "O Tribunal Superior Eleitoral, os Tribunais Regionais Eleitorais, os juízes eleitorais e as Juntas Eleitorais."
+   ],
+   [
+    "Qual a idade mínima para concorrer a Vereador?",
+    "Dezoito anos."
+   ],
+   [
+    "Pela Lei 9.504/1997, em que Municípios pode haver segundo turno para Prefeito?",
+    "Só nos Municípios com mais de duzentos mil eleitores. Nos demais, é eleito quem obtiver a maioria simples dos votos, sem contar brancos e nulos."
+   ],
+   [
+    "Pela Lei 9.504/1997, o eleitor pode usar broche ou adesivo de seu candidato no dia da eleição?",
+    "Sim, como manifestação individual e silenciosa; é vedada a aglomeração com vestuário padronizado que caracterize manifestação coletiva."
+   ],
+   [
+    "O primo de um governador pode candidatar-se a deputado estadual no mesmo Estado?",
+    "Pode. O primo é parente de quarto grau, e a inelegibilidade reflexa só alcança até o segundo grau."
+   ],
+   [
+    "Pela Lei 9.504/1997, é permitida propaganda eleitoral paga na internet?",
+    "Não, exceto o impulsionamento de conteúdos, identificado de forma inequívoca como tal."
+   ],
+   [
+    "Pela Lei 9.504/1997, a Administração pode distribuir bens ou benefícios gratuitos em ano eleitoral?",
+    "Não, exceto em calamidade pública, estado de emergência ou programas sociais autorizados em lei e já em execução orçamentária no exercício anterior."
+   ],
+   [
+    "Por quanto tempo o empregado pode faltar ao serviço, sem prejuízo do salário, para se alistar ou pedir transferência?",
+    "Por até 2 dias, desde que avise o empregador com 48 horas de antecedência."
+   ],
+   [
+    "Quais são as exceções que permitem prender eleitor no período de proteção do Código Eleitoral?",
+    "Flagrante delito, sentença criminal condenatória por crime inafiançável ou desrespeito a salvo-conduto."
+   ],
+   [
+    "Qual a diferença de momento entre a AIRC e a AIME?",
+    "A AIRC cabe em 5 dias da publicação do pedido de registro. A AIME cabe em 15 dias da diplomação, contra o mandato já obtido."
+   ]
+  ]
+ },
+ {
+  "nome": "Macroeconomia",
+  "total": 297,
+  "cards": [
+   [
+    "Quais são as fases do ciclo econômico e os pontos de virada?",
+    "Expansão até o pico, contração (recessão) até o vale, e nova expansão. Pico e vale são os pontos de virada."
+   ],
+   [
+    "Uma pessoa deixa de pagar diarista e passa a fazer a própria faxina. O que ocorre com o PIB medido?",
+    "Cai, porque o serviço doméstico pago entrava no PIB e o trabalho doméstico não remunerado feito pela própria família não é contabilizado."
+   ],
+   [
+    "Para que serve uma medida de núcleo de inflação?",
+    "Para captar a tendência da inflação, retirando ou suavizando itens voláteis ou sujeitos a choques temporários. Ajuda a separar pressão persistente de ruído."
+   ],
+   [
+    "Um país gasta internamente (absorção) mais do que produz. O que isso implica para as exportações líquidas?",
+    "Exportações líquidas negativas: como NX = Y menos A, absorção maior que o produto significa que o excesso de gasto é atendido por importações líquidas."
+   ],
+   [
+    "Pela regra de Keynes, quando um projeto de investimento é realizado?",
+    "Quando a eficiência marginal do capital supera a taxa de juros de mercado. O investimento avança até que a eficiência marginal se iguale aos juros."
+   ],
+   [
+    "Que custo da inflação esperada recebe o nome de custo de sola de sapato?",
+    "O gasto de tempo e recursos para manter menos moeda em caixa. Com juro nominal mais alto, as pessoas reduzem os saldos monetários e precisam ir mais vezes ao banco."
+   ],
+   [
+    "Se a propensão marginal a consumir aumenta, o que ocorre com a inclinação da curva IS?",
+    "A IS fica mais plana (mais horizontal). Com multiplicador maior, uma mesma queda dos juros gera aumento maior da renda de equilíbrio."
+   ],
+   [
+    "Por que, no modelo de Solow, só o progresso técnico explica crescimento sustentado da renda per capita?",
+    "Porque a acumulação de capital, sozinha, esbarra nos rendimentos decrescentes e leva ao estado estacionário. Só o aumento contínuo da eficiência sustenta o crescimento per capita."
+   ],
+   [
+    "A razão de sacrifício é 2. Quanto produto se perde para reduzir a inflação de 10% para 4%?",
+    "12 pontos percentuais do PIB anual, acumulados no período. São 6 pontos de desinflação vezes 2."
+   ],
+   [
+    "Pequena economia com câmbio fixo e mobilidade perfeita de capitais. O juro internacional sobe. O que ocorre?",
+    "Há saída de capitais; para defender a paridade, o banco central vende reservas, a oferta de moeda cai, os juros internos acompanham os externos e a renda cai."
+   ]
+  ]
+ },
+ {
+  "nome": "Contabilidade de Custos",
+  "total": 297,
+  "cards": [
+   [
+    "O que é custo primário?",
+    "É a soma da matéria-prima (material direto) com a mão de obra direta."
+   ],
+   [
+    "Qual a diferença central entre custeio por absorção e custeio variável quanto aos custos fixos de produção?",
+    "Na absorção, os custos fixos de produção são apropriados aos produtos e ficam no estoque até a venda. No custeio variável, são despesa do período em que ocorrem."
+   ],
+   [
+    "O que é o ponto de equilíbrio contábil?",
+    "É o volume de vendas em que a receita total iguala os custos e despesas totais, ou seja, o lucro contábil é zero."
+   ],
+   [
+    "O que é margem de segurança operacional?",
+    "É o excesso das vendas atuais (ou previstas) sobre as vendas no ponto de equilíbrio: quanto as vendas podem cair antes de a empresa ter prejuízo."
+   ],
+   [
+    "Qual método de custeio é aceito pela legislação societária e fiscal brasileira para avaliar estoques?",
+    "O custeio por absorção, que atribui aos produtos todos os custos de produção."
+   ],
+   [
+    "No ABC, o que é uma atividade?",
+    "É uma ação que combina recursos (pessoas, materiais, tecnologia) para gerar um resultado, como emitir pedidos de compra, preparar máquinas ou inspecionar lotes."
+   ],
+   [
+    "O que caracteriza um departamento de serviço (auxiliar), como manutenção ou almoxarifado?",
+    "O produto não passa por ele; o departamento presta serviços a outros departamentos. Por isso seus custos são transferidos aos departamentos que o utilizam antes de chegar aos produtos."
+   ],
+   [
+    "Mantidos os demais valores, se o estoque final de produtos acabados aumenta, o CPV aumenta ou diminui?",
+    "Diminui, pois parte maior do custo fica ativada no estoque em vez de ir para o resultado."
+   ],
+   [
+    "CIF de R$ 90.000 rateados por horas-máquina: o produto A usou 2.000 horas e o B, 1.000 horas. Quanto cabe a A?",
+    "R$ 60.000 (2/3 do total); B recebe R$ 30.000."
+   ],
+   [
+    "Qual a diferença entre custeio-meta (target costing) e custeio kaizen quanto à fase de aplicação?",
+    "O custeio-meta atua no planejamento e projeto do produto, antes da produção. O kaizen busca reduções contínuas e graduais de custo durante a fase de fabricação."
+   ]
+  ]
+ },
+ {
+  "nome": "Análise das Demonstrações Contábeis",
+  "total": 297,
+  "cards": [
+   [
+    "O que mede a liquidez geral?",
+    "A capacidade de pagar todas as dívidas, de curto e longo prazo, com os ativos realizáveis (circulante e longo prazo), sem depender de investimentos, imobilizado e intangível."
+   ],
+   [
+    "Duplicatas a receber de clientes entram no numerador da liquidez imediata?",
+    "Não. Entram apenas as disponibilidades: caixa, bancos e equivalentes de caixa."
+   ],
+   [
+    "A análise vertical, isoladamente, mede a evolução de uma conta ao longo dos anos?",
+    "Não. Ela compara contas com um total dentro do mesmo período. A evolução de uma conta no tempo é objeto da análise horizontal."
+   ],
+   [
+    "Na análise horizontal, uma conta com número-índice 85 em relação ao ano-base teve que variação?",
+    "Redução de 15% em relação ao ano-base (85 menos 100)."
+   ],
+   [
+    "PMRE de 60 dias, PMRV de 45 dias e PMPC de 50 dias. Quais os ciclos operacional e financeiro?",
+    "Ciclo operacional de 105 dias (60 + 45) e ciclo financeiro de 55 dias (105 - 50)."
+   ],
+   [
+    "O que significa um ciclo financeiro negativo?",
+    "Que a empresa recebe dos clientes antes de pagar os fornecedores; a operação é financiada pelos fornecedores, situação comum em supermercados."
+   ],
+   [
+    "Por que um supermercado costuma ter giro do ativo alto e margem baixa, enquanto uma joalheria tende ao oposto?",
+    "O supermercado vende grande volume com pouco lucro por unidade; a joalheria vende pouco volume com margem unitária alta. Ambos podem alcançar retorno parecido sobre o ativo."
+   ],
+   [
+    "A receita cresceu 15% nominais num ano com inflação de 10%. Qual o crescimento real?",
+    "Cerca de 4,55%: 1,15 / 1,10 = 1,0455. Subtrair as taxas (5%) é aproximação, não o valor correto."
+   ],
+   [
+    "Empréstimo bancário de curto prazo entra no cálculo da NCG?",
+    "Não. É passivo errático (financeiro); afeta o saldo de tesouraria, e não a NCG."
+   ],
+   [
+    "O que ocorre com o grau de alavancagem operacional quando a empresa opera próxima do ponto de equilíbrio?",
+    "Fica muito alto, pois o LAJIR, no denominador, se aproxima de zero; pequenas variações nas vendas causam grandes variações percentuais no lucro operacional."
+   ]
+  ]
+ },
+ {
+  "nome": "Inglês",
+  "total": 297,
+  "cards": [
+   [
+    "Em orações relativas, qual é a diferença básica entre \"who\" e \"which\"?",
+    "\"Who\" retoma pessoas (the officer who called). \"Which\" retoma coisas, animais e ideias (the rule which changed)."
+   ],
+   [
+    "Por que \"The informations are useful\" está errada?",
+    "\"Information\" é incontável em inglês: não tem plural e pede verbo no singular. O correto é \"The information is useful\"."
+   ],
+   [
+    "Qual é a diferença entre \"Few companies survived\" e \"A few companies survived\"?",
+    "\"Few\" tem sentido negativo: poucas, quase nenhuma. \"A few\" tem sentido positivo: algumas empresas sobreviveram."
+   ],
+   [
+    "Qual é a forma correta: \"Every employees have a badge\" ou \"Every employee has a badge\"?",
+    "\"Every employee has a badge.\" \"Every\" significa todos, mas pede substantivo e verbo no singular."
+   ],
+   [
+    "Como se distinguem policy, politics e police?",
+    "Policy é política no sentido de diretriz, como em fiscal policy. Politics é a atividade política, partidária ou de poder. Police é a polícia."
+   ],
+   [
+    "Qual é a diferença entre \"He stopped to smoke\" e \"He stopped smoking\"?",
+    "\"Stopped to smoke\": ele parou o que fazia para fumar. \"Stopped smoking\": ele parou de fumar."
+   ],
+   [
+    "Por que está errada a frase \"We look forward to hear from you\"?",
+    "Porque, em \"look forward to\", o \"to\" é preposição e pede verbo em -ing. O correto é \"We look forward to hearing from you\"."
+   ],
+   [
+    "Qual forma está correta em inglês: \"despite of the cost\" ou \"in spite of the cost\"?",
+    "\"In spite of the cost\". Despite nunca leva of: diz-se \"despite the cost\". As duas formas corretas significam \"apesar do custo\"."
+   ],
+   [
+    "Por que está errada a frase \"The report, that was long, surprised everyone\"?",
+    "Porque a oração entre vírgulas é explicativa (non-defining), e nela não se usa \"that\". O correto é \"The report, which was long, surprised everyone\"."
+   ],
+   [
+    "Um vaso descrito como \"an exquisite vase\" recebeu um elogio ou uma crítica?",
+    "Um elogio: exquisite é requintado, primoroso. Esquisito, em inglês, é odd, strange ou weird."
+   ]
+  ]
+ },
+ {
+  "nome": "Arquivologia",
+  "total": 291,
+  "cards": [
+   [
+    "Qual a função do arquivo permanente?",
+    "Preservar de forma definitiva os documentos de valor secundário e franquear seu acesso a pesquisadores e cidadãos."
+   ],
+   [
+    "Por que se transferem documentos do arquivo corrente para o intermediário?",
+    "Para liberar espaço e equipamentos nos setores, reduzir custos e facilitar a localização dos documentos de uso frequente."
+   ],
+   [
+    "Qual a diferença entre correspondência ostensiva e sigilosa?",
+    "Ostensiva é a que pode ser de conhecimento geral, sem restrição de acesso. Sigilosa tem conteúdo de acesso restrito a pessoas autorizadas."
+   ],
+   [
+    "Em que fase do ciclo vital a classificação deve ser feita, idealmente?",
+    "Na fase corrente, de preferência no momento da produção ou do recebimento do documento."
+   ],
+   [
+    "O que determina o princípio do respeito à ordem original?",
+    "Que o arquivo mantenha a ordem interna dada aos documentos pela entidade produtora, pois ela reflete suas atividades."
+   ],
+   [
+    "Pela Lei 12.527/2011, o que ocorre quando termina o prazo de classificação de uma informação sigilosa?",
+    "Ela se torna automaticamente de acesso público, sem necessidade de ato de desclassificação."
+   ],
+   [
+    "A plastificação de documentos históricos é recomendada para protegê-los?",
+    "Não. É procedimento irreversível e agressivo ao papel, contrário ao princípio da reversibilidade."
+   ],
+   [
+    "Qual a diferença entre desmembramento e desentranhamento de processo?",
+    "No desmembramento, separa-se parte da documentação para formar um novo processo. No desentranhamento, apenas se retiram folhas ou peças do processo."
+   ],
+   [
+    "Como se alfabeta Antônio Almeida Filho?",
+    "Almeida Filho, Antônio: Filho, Júnior, Neto e Sobrinho integram o último sobrenome, mas não são considerados na ordenação alfabética."
+   ],
+   [
+    "Quais são os seis elementos considerados essenciais para intercâmbio na ISAD(G)?",
+    "Código de referência, título, produtor, data(s), dimensão da unidade de descrição e nível de descrição."
+   ]
+  ]
+ },
+ {
+  "nome": "Contabilidade Pública",
+  "total": 277,
+  "cards": [
+   [
+    "Qual a diferença entre variação patrimonial qualitativa e quantitativa?",
+    "A qualitativa altera só a composição dos elementos patrimoniais, sem mudar o patrimônio líquido. A quantitativa aumenta ou diminui o patrimônio líquido."
+   ],
+   [
+    "Entre as DCASP, qual retrata a posição do patrimônio numa data, e não fluxos de um período?",
+    "O Balanço Patrimonial; BO, BF, DVP, DFC e DMPL evidenciam movimentos ocorridos ao longo do exercício."
+   ],
+   [
+    "Pela Lei 4.320/1964, o que compreende a dívida flutuante?",
+    "Os restos a pagar, excluídos os serviços da dívida; os serviços da dívida a pagar; os depósitos; e os débitos de tesouraria."
+   ],
+   [
+    "Sob o enfoque patrimonial, quando se reconhece o crédito tributário e a VPA correspondente?",
+    "Quando ocorre o fato gerador e o crédito pode ser mensurado com confiabilidade, independentemente da arrecadação."
+   ],
+   [
+    "Um Município vende um imóvel exatamente pelo seu valor contábil. Há VPA?",
+    "Não. Há receita orçamentária de capital, mas o fato é permutativo: o imóvel sai e entra caixa de igual valor. Só haveria ganho ou perda pela diferença."
+   ],
+   [
+    "Um município recebe um imóvel em doação. Isso aparece no Balanço Orçamentário? E na DVP?",
+    "Não aparece no BO, pois não há receita orçamentária; na DVP é variação patrimonial aumentativa, independente da execução orçamentária."
+   ],
+   [
+    "O IPTU pago por um contribuinte é receita com ou sem contraprestação?",
+    "Sem contraprestação. O tributo não dá ao contribuinte direito a um serviço específico de valor equivalente."
+   ],
+   [
+    "Qual a ligação entre a DVP e a DMPL?",
+    "O resultado patrimonial apurado na DVP entra na DMPL como uma das mutações do patrimônio líquido do período."
+   ],
+   [
+    "O pagamento de uma despesa orçamentária já liquidada gera lançamentos em quantas naturezas de informação?",
+    "Nas três: orçamentária (crédito liquidado passa a pago), patrimonial (baixa do passivo contra o caixa) e de controle (recurso passa a utilizado)."
+   ],
+   [
+    "Entre quais pares de classes do PCASP se fecham os lançamentos orçamentários e os de controle?",
+    "Os orçamentários se fecham entre as classes 5 e 6; os de controle, entre as classes 7 e 8. Por isso o saldo total da classe 5 iguala o da 6, e o da 7 iguala o da 8."
+   ]
+  ]
+ },
+ {
+  "nome": "Direito Sanitário e Legislação do SUS",
+  "total": 270,
+  "cards": [
+   [
+    "Segundo o art. 196 da Constituição, por meio de que tipos de políticas o Estado garante o direito à saúde?",
+    "Políticas sociais e econômicas. Elas visam reduzir o risco de doença e de outros agravos e assegurar o acesso às ações e serviços de saúde."
+   ],
+   [
+    "Fiscais interditam uma clínica de estética por uso de material não esterilizado. Que vigilância do SUS está em ação?",
+    "Vigilância sanitária, que abrange o controle da prestação de serviços relacionados direta ou indiretamente com a saúde."
+   ],
+   [
+    "Quem homologa as decisões do Conselho de Saúde?",
+    "O chefe do poder legalmente constituído em cada esfera de governo. No Município, por exemplo, o prefeito."
+   ],
+   [
+    "Quem tem a atribuição de incorporar novos medicamentos ao SUS: o Ministério da Saúde ou a Conitec?",
+    "O Ministério da Saúde. A Conitec o assessora."
+   ],
+   [
+    "O direito da mulher a acompanhante, previsto na Lei 8.080, vale apenas na rede pública?",
+    "Não. Vale em consultas, exames e procedimentos realizados em unidades de saúde públicas ou privadas."
+   ],
+   [
+    "Ao fiscalizar e inspecionar alimentos, o SUS pode controlar também o teor nutricional deles?",
+    "Sim. A Constituição inclui o controle do teor nutricional, além da fiscalização de bebidas e águas para consumo humano."
+   ],
+   [
+    "Pela Lei 8.080, as ações de saúde bucal ficam restritas à atenção básica?",
+    "Não. Elas ocorrem em todos os níveis de complexidade, de forma individual e coletiva, dentro da integralidade da atenção."
+   ],
+   [
+    "Qual ente é responsável pelo vencimento dos agentes comunitários de saúde e de combate às endemias?",
+    "A União. Cabe aos Estados, ao Distrito Federal e aos Municípios estabelecer outras vantagens, incentivos, auxílios, gratificações e indenizações."
+   ],
+   [
+    "O gasto municipal com assistência à saúde exclusiva de seus servidores conta para o mínimo da LC 141?",
+    "Não. Fica fora a assistência à saúde que não atenda ao princípio de acesso universal."
+   ],
+   [
+    "O que os gestores do SUS são obrigados a divulgar na internet sobre as farmácias públicas sob sua gestão?",
+    "Os estoques de medicamentos, de forma acessível ao cidadão comum."
+   ]
+  ]
+ },
+ {
+  "nome": "Políticas Públicas",
+  "total": 261,
+  "cards": [
+   [
+    "O que significa accountability na gestão pública?",
+    "A obrigação de quem exerce poder público de prestar contas de seus atos, somada à possibilidade de ser responsabilizado e sancionado por eles."
+   ],
+   [
+    "O que são os conselhos de políticas públicas?",
+    "Órgãos colegiados permanentes, em geral com representantes do governo e da sociedade civil, que participam da formulação e do controle de políticas setoriais."
+   ],
+   [
+    "Que particularidade tem o federalismo brasileiro de 1988 quanto aos municípios?",
+    "Os municípios são entes federativos autônomos, ao lado da União, dos Estados e do DF, formando uma federação de três níveis."
+   ],
+   [
+    "Qual a diferença entre indicador de produto e indicador de resultado?",
+    "O de produto mede bens e serviços entregues, como número de vacinas aplicadas. O de resultado mede efeitos sobre o público-alvo, como a proporção de crianças com vacinação completa."
+   ],
+   [
+    "Qual a diferença entre audiência pública e consulta pública?",
+    "A audiência é uma sessão aberta de debate oral com os interessados. A consulta recolhe contribuições, em geral por escrito, sobre uma proposta, dentro de um prazo definido."
+   ],
+   [
+    "Política pública e decisão política são a mesma coisa?",
+    "Não. Toda política pública envolve decisões políticas, mas uma decisão isolada não é política pública; esta exige um conjunto de decisões e ações para implementá-las."
+   ],
+   [
+    "O que é insulamento burocrático?",
+    "Proteção de núcleos técnicos do Estado contra a interferência de partidos, clientelas e pressões externas, para conduzir políticas com critérios técnicos."
+   ],
+   [
+    "Que autor é apontado como pioneiro da ideia de dividir o processo de política pública em estágios?",
+    "Harold Lasswell, um dos fundadores da análise de políticas públicas."
+   ],
+   [
+    "Quais são as três características das anarquias organizadas no modelo da lata de lixo?",
+    "Preferências problemáticas e pouco claras, tecnologia ou processos pouco compreendidos e participação fluida dos decisores."
+   ],
+   [
+    "Que fases o ciclo de Secchi tem a mais em comparação com o de Howlett e Ramesh?",
+    "A identificação do problema, antes da agenda, e a extinção, depois da avaliação."
+   ]
+  ]
+ },
+ {
+  "nome": "Física",
+  "total": 257,
+  "cards": [
+   [
+    "Qual a diferença entre massa e peso?",
+    "Massa mede a inércia do corpo, em quilogramas, e não muda com o local. Peso é a força com que o planeta atrai o corpo (P = m · g), medida em newtons, e varia com a gravidade local."
+   ],
+   [
+    "Qual a diferença entre grandeza escalar e grandeza vetorial?",
+    "A escalar fica definida por valor e unidade (massa, tempo, temperatura). A vetorial exige também direção e sentido (velocidade, aceleração, força)."
+   ],
+   [
+    "Quanto valem 30 °C na escala Fahrenheit?",
+    "Por TC/5 = (TF - 32)/9: TF = 30 x 9/5 + 32 = 86 °F."
+   ],
+   [
+    "Um carro vai 30 km de A até B e volta pelo mesmo caminho até A. Qual a distância percorrida e qual o deslocamento?",
+    "Distância percorrida de 60 km e deslocamento nulo, porque as posições inicial e final coincidem."
+   ],
+   [
+    "No gráfico v x t, a velocidade cai em linha reta de 30 m/s para 10 m/s em 5 s. Qual a aceleração?",
+    "-4 m/s²: variação de -20 m/s dividida por 5 s. O sinal negativo indica frenagem."
+   ],
+   [
+    "Com que velocidade chega ao solo um objeto solto de 20 m de altura (g = 10 m/s²)?",
+    "20 m/s: v² = 2.g.h = 400."
+   ],
+   [
+    "Como varia o som percebido da sirene de uma viatura que se aproxima e depois se afasta de um observador parado?",
+    "Na aproximação, a frequência percebida é maior (mais aguda). No afastamento, é menor (mais grave). É o efeito Doppler."
+   ],
+   [
+    "Um carro a 60 km/h precisa de 20 m para frear. Com a mesma desaceleração, quanto precisará a 120 km/h?",
+    "80 m. A velocidade dobrou, então a distância de frenagem fica 4 vezes maior."
+   ],
+   [
+    "No MCU, o vetor velocidade é constante?",
+    "Não. Só o módulo é constante; a direção muda a todo instante, por isso existe aceleração centrípeta."
+   ],
+   [
+    "Se a compressão de uma mola dobra, o que acontece com a energia potencial elástica armazenada?",
+    "Quadruplica, pois Ee depende do quadrado da deformação."
+   ]
+  ]
+ },
+ {
+  "nome": "Gestão de Pessoas",
+  "total": 255,
+  "cards": [
+   [
+    "Em gestão de pessoas, o que é recrutamento?",
+    "É o conjunto de técnicas e procedimentos para atrair candidatos potencialmente qualificados para a organização. É essencialmente uma atividade de comunicação e divulgação de oportunidades."
+   ],
+   [
+    "Qual a diferença entre treinamento e desenvolvimento de pessoas?",
+    "O treinamento foca o cargo atual e tem prazo curto. O desenvolvimento visa cargos futuros e o crescimento da pessoa na carreira, com horizonte de médio e longo prazo."
+   ],
+   [
+    "Qual a diferença entre competências técnicas e competências comportamentais?",
+    "As técnicas referem-se ao domínio de conhecimentos e métodos de uma área. As comportamentais referem-se a atitudes e relações, como comunicação, liderança e trabalho em equipe."
+   ],
+   [
+    "Na seleção vista como processo de decisão, quem decide sobre a admissão do candidato?",
+    "O gestor da área requisitante (responsabilidade de linha). O órgão de RH presta serviço especializado de assessoria (função de staff), aplicando técnicas e recomendando."
+   ],
+   [
+    "Qual a ênfase do modelo clássico (tradicional) de desenho de cargos?",
+    "Dividir o trabalho em tarefas simples, repetitivas e especializadas, padronizando o método para obter máxima eficiência, com separação entre quem planeja e quem executa."
+   ],
+   [
+    "Qual a diferença entre eustresse e distresse?",
+    "Eustresse é o estresse positivo, que estimula e mobiliza a pessoa; distresse é o negativo, excessivo ou prolongado, que prejudica saúde e desempenho."
+   ],
+   [
+    "O que caracteriza a negociação distributiva?",
+    "Divide um montante fixo de recursos: o que uma parte ganha a outra perde (ganha-perde, soma zero), com interesses opostos e foco no curto prazo."
+   ],
+   [
+    "Quando o objetivo é analisar as perdas de pessoal, como se calcula a rotatividade?",
+    "Usam-se apenas os desligamentos: desligamentos x 100 / efetivo médio, sem computar as admissões."
+   ],
+   [
+    "Quais são os cinco níveis de avaliação de treinamento de Hamblin?",
+    "Reação, aprendizagem, comportamento no cargo, mudança organizacional e valor final, que expressa o efeito do treinamento em resultados como produção e custos."
+   ],
+   [
+    "O que caracteriza o comprometimento afetivo, segundo Meyer e Allen?",
+    "Ligação emocional e identificação com a organização: a pessoa permanece porque quer. É o componente mais associado a melhor desempenho e menor rotatividade."
+   ]
+  ]
+ },
+ {
+  "nome": "Comércio Exterior",
+  "total": 254,
+  "cards": [
+   [
+    "Qual a diferença entre o princípio da nação mais favorecida e o do tratamento nacional?",
+    "A NMF veda discriminar entre produtos de diferentes parceiros. O tratamento nacional veda tratar o importado, já internalizado, pior que o similar nacional em tributos e regulação internos."
+   ],
+   [
+    "Em regra, nos Incoterms, quem faz o desembaraço de importação? Qual a exceção?",
+    "O comprador, em todas as regras exceto o DDP, em que cabe ao vendedor. O desembaraço de exportação, por sua vez, é do vendedor em todas exceto o EXW."
+   ],
+   [
+    "No CFR, o vendedor paga o frete até o porto de destino. Até onde vai o risco dele?",
+    "Só até a mercadoria estar a bordo no porto de embarque. Uma perda durante a viagem marítima é risco do comprador, embora o frete tenha sido pago pelo vendedor."
+   ],
+   [
+    "Como são tomadas as decisões dos órgãos do Mercosul?",
+    "Por consenso e com a presença de todos os Estados Partes. Não há votação por maioria."
+   ],
+   [
+    "Que órgão exerce a titularidade da personalidade jurídica do Mercosul e negocia acordos em seu nome?",
+    "O Conselho do Mercado Comum. A negociação pode ser delegada ao Grupo Mercado Comum por mandato expresso."
+   ],
+   [
+    "Qual a ordem dos métodos de valoração do AVA?",
+    "1) valor de transação; 2) mercadorias idênticas; 3) mercadorias similares; 4) dedutivo; 5) computado; 6) último recurso. A aplicação é sequencial."
+   ],
+   [
+    "Qual o objeto do Acordo TRIPS da OMC?",
+    "Fixar padrões mínimos de proteção e de aplicação dos direitos de propriedade intelectual, como patentes, marcas e direitos autorais, sujeitos à solução de controvérsias da OMC."
+   ],
+   [
+    "Uma investigação antidumping pode começar sem petição da indústria doméstica?",
+    "Sim, excepcionalmente e de forma justificada, a Secex pode iniciá-la de ofício, desde que tenha indícios suficientes de dumping, dano e nexo causal."
+   ],
+   [
+    "Basta que a medida proteja a saúde humana para ser aceita pela exceção do art. XX do GATT?",
+    "Não. Além de se enquadrar em uma das alíneas, a medida não pode ser aplicada como discriminação arbitrária ou injustificável nem como restrição disfarçada ao comércio (caput do artigo)."
+   ],
+   [
+    "Como se classifica um sortido acondicionado para venda a retalho, segundo a RGI 3b?",
+    "Pela matéria ou artigo que lhe confira a característica essencial, quando a RGI 3a não resolver."
+   ]
+  ]
+ },
+ {
+  "nome": "Controle Interno e Externo",
+  "total": 251,
+  "cards": [
+   [
+    "Pela CF, quem é o titular do controle externo da União: o Congresso Nacional ou o TCU?",
+    "O Congresso Nacional. O TCU exerce competências próprias, mas atua como órgão de auxílio desse controle externo."
+   ],
+   [
+    "Quantos ministros integram o TCU, onde fica sua sede e qual o alcance de sua jurisdição?",
+    "Nove ministros, sede no Distrito Federal e jurisdição em todo o território nacional."
+   ],
+   [
+    "Na CF, quem susta diretamente um ato administrativo ilegal e quem susta um contrato?",
+    "O ato é sustado pelo TCU; o contrato, pelo Congresso Nacional, que solicita de imediato ao Executivo as medidas cabíveis."
+   ],
+   [
+    "Qual o prazo para o Presidente da República prestar ao Congresso Nacional as contas do exercício anterior?",
+    "Sessenta dias após a abertura da sessão legislativa."
+   ],
+   [
+    "Uma associação de moradores pode ajuizar ação popular contra contrato lesivo da prefeitura?",
+    "Não. A legitimidade é do cidadão, pessoa física no gozo dos direitos políticos; pessoa jurídica não tem legitimidade para a ação popular."
+   ],
+   [
+    "Quem pode exercer controle de legalidade e quem pode exercer controle de mérito sobre os atos administrativos?",
+    "Legalidade: a própria Administração, o Legislativo e o Judiciário. Mérito: em regra só a própria Administração, salvo hipóteses de controle político previstas na Constituição."
+   ],
+   [
+    "Pela Súmula 653 do STF, como se dividem as indicações dos sete conselheiros do Tribunal de Contas estadual?",
+    "Quatro escolhidos pela Assembleia Legislativa e três pelo Governador."
+   ],
+   [
+    "Qual tribunal julga os conselheiros dos Tribunais de Contas dos Estados nos crimes comuns e de responsabilidade?",
+    "O Superior Tribunal de Justiça, que também julga os membros dos Conselhos ou Tribunais de Contas dos Municípios."
+   ],
+   [
+    "A pretensão de ressarcimento ao erário baseada em decisão de Tribunal de Contas é imprescritível?",
+    "Não. O STF fixou que essa pretensão é prescritível."
+   ],
+   [
+    "Qual órgão efetua o cálculo das quotas dos fundos de participação dos Estados e dos Municípios?",
+    "O Tribunal de Contas da União."
+   ]
+  ]
+ },
+ {
+  "nome": "Lei de Execução Penal (LEP) - Lei nº 7.210 de 1984",
+  "total": 251,
+  "cards": [
+   [
+    "Pela LEP, em que casos cabe a permissão de saída?",
+    "Falecimento ou doença grave do cônjuge, companheira, ascendente, descendente ou irmão, e necessidade de tratamento médico."
+   ],
+   [
+    "Pela LEP, quem concede a saída temporária e quem deve ser ouvido?",
+    "O juiz da execução, por ato motivado, ouvidos o Ministério Público e a administração penitenciária."
+   ],
+   [
+    "Pela LEP, qual o efeito da falta grave sobre o tempo remido?",
+    "O juiz pode revogar até 1/3 do tempo remido, recomeçando a contagem a partir da data da infração disciplinar."
+   ],
+   [
+    "Pela LEP, além do regime aberto, qual pena é cumprida na Casa do Albergado?",
+    "A pena de limitação de fim de semana."
+   ],
+   [
+    "Segundo a LEP, alguém pode ser recolhido para cumprir pena privativa de liberdade sem guia de recolhimento?",
+    "Não. Ninguém será recolhido para cumprimento de pena privativa de liberdade sem a guia expedida pela autoridade judiciária."
+   ],
+   [
+    "Pela LEP, quem está sujeito à disciplina?",
+    "O condenado à pena privativa de liberdade ou restritiva de direitos e o preso provisório."
+   ],
+   [
+    "Pela LEP, a quem compete a execução penal se a lei local de organização judiciária não indicar o juiz?",
+    "Ao juiz da sentença. A regra é o juiz indicado na lei local de organização judiciária; na ausência dela, executa o juiz que proferiu a sentença."
+   ],
+   [
+    "Pela LEP, quais obrigações são sempre impostas ao liberado condicional?",
+    "Obter ocupação lícita em prazo razoável, se apto ao trabalho; comunicar periodicamente ao juiz sua ocupação; e não mudar do território da comarca sem prévia autorização."
+   ],
+   [
+    "Pela LEP, o que o juiz pode fazer se, durante a pena privativa de liberdade, sobrevier doença mental ao condenado?",
+    "Determinar a substituição da pena por medida de segurança, de ofício ou a requerimento do MP, da Defensoria ou da autoridade administrativa."
+   ],
+   [
+    "Um Estado quer contratar empresa privada para transportar presos ao fórum e a hospitais. A LEP permite?",
+    "Não. O transporte de presos para órgãos do Judiciário, hospitais e outros locais externos é atividade indelegável, assim como classificação, sanções disciplinares e controle de rebeliões."
+   ]
+  ]
+ },
+ {
+  "nome": "Conhecimentos Bancários",
+  "total": 250,
+  "cards": [
+   [
+    "Quando o portador entra no crédito rotativo do cartão?",
+    "Quando paga valor inferior ao total da fatura. O saldo restante é financiado pelo emissor, com encargos, até a fatura seguinte."
+   ],
+   [
+    "Qual a diferença entre opção de compra (call) e opção de venda (put)?",
+    "A call dá ao titular o direito de comprar o ativo pelo preço de exercício; a put dá o direito de vendê-lo. Em ambas o lançador assume a obrigação."
+   ],
+   [
+    "Quem compra debênture de uma companhia é sócio ou credor dela?",
+    "Credor. A debênture é título de dívida emitido pela sociedade para captar recursos, com remuneração e prazo definidos na escritura de emissão."
+   ],
+   [
+    "Que efeito tem a redução da alíquota do recolhimento compulsório sobre o crédito?",
+    "Expansionista. Os bancos precisam reter menos recursos no Banco Central e ficam com mais dinheiro para emprestar."
+   ],
+   [
+    "No mercado primário de ações, para quem vai o dinheiro pago pelo investidor?",
+    "Para a companhia emissora, pois são títulos novos colocados pela primeira vez no mercado, como numa oferta pública inicial."
+   ],
+   [
+    "O que é um título de capitalização?",
+    "É um produto em que o cliente faz pagamentos, concorre a sorteios e, ao fim do prazo, resgata parte ou todo o valor aplicado. Não é investimento nem seguro, e é fiscalizado pela Susep."
+   ],
+   [
+    "O que é o STR no Sistema de Pagamentos Brasileiro?",
+    "O Sistema de Transferência de Reservas, operado pelo Banco Central, que liquida transferências entre instituições de forma bruta e em tempo real, uma a uma, sem compensação."
+   ],
+   [
+    "CVM e Banco Central estão vinculados a algum Ministério?",
+    "A CVM é vinculada ao Ministério da Fazenda. O Banco Central, desde a LC 179/2021, não tem vinculação a Ministério."
+   ],
+   [
+    "Qual entidade fiscaliza as entidades fechadas de previdência complementar, os fundos de pensão?",
+    "A Previc, Superintendência Nacional de Previdência Complementar, autarquia que segue as normas do Conselho Nacional de Previdência Complementar."
+   ],
+   [
+    "Pelo Código Civil, a hipoteca só pode recair sobre imóveis?",
+    "Não. Além de imóveis e seus acessórios, podem ser hipotecados, entre outros, navios, aeronaves e estradas de ferro."
+   ]
+  ]
+ },
+ {
+  "nome": "Segurança Pública",
+  "total": 249,
+  "cards": [
+   [
+    "Embora sejam reserva do Exército, a quem se subordinam as polícias militares e os bombeiros militares estaduais?",
+    "Aos Governadores dos Estados, do Distrito Federal e dos Territórios."
+   ],
+   [
+    "Pela CF, além das atribuições definidas em lei, o que incumbe aos corpos de bombeiros militares?",
+    "A execução de atividades de defesa civil."
+   ],
+   [
+    "No policiamento comunitário, o que significa policiamento descentralizado e personalizado?",
+    "O policial é fixado em uma área por tempo prolongado, conhece os moradores e é conhecido por eles, com autonomia para resolver problemas locais."
+   ],
+   [
+    "Quem pode apresentar representações, elogios e sugestões à ouvidoria sobre a atuação de profissionais do Susp?",
+    "Qualquer pessoa. A ouvidoria encaminha o caso ao órgão com atribuição para as providências legais e dá resposta ao requerente."
+   ],
+   [
+    "Como o policiamento tradicional e o comunitário costumam medir a eficácia policial?",
+    "O tradicional mede tempo de resposta, prisões e apreensões. O comunitário valoriza a ausência de crime e desordem, a solução de problemas e a confiança da população."
+   ],
+   [
+    "Em que consiste o policiamento de pontos quentes (hot spots)?",
+    "Em concentrar o patrulhamento e outras ações nos poucos locais em que se concentra grande parte dos crimes, identificados por análise criminal."
+   ],
+   [
+    "No modelo japonês de policiamento, qual a diferença entre o Koban e o Chuzaisho?",
+    "O Koban é um pequeno posto policial urbano, com equipes em turnos. O Chuzaisho é um posto residencial, típico de áreas rurais, em que o policial mora com a família na própria base."
+   ],
+   [
+    "No método SARA, o que se faz na fase de avaliação (Assessment) quando a resposta não resolveu o problema?",
+    "Mede-se o efeito da resposta e, se o problema persiste, retoma-se o ciclo, revendo a análise ou a resposta adotada."
+   ],
+   [
+    "Os Conselhos de Segurança Pública podem impor providências às autoridades de segurança?",
+    "Não. Acompanham as instituições e podem recomendar providências legais às autoridades competentes."
+   ],
+   [
+    "A Lei 13.675/2018 inclui emergências e desastres entre os princípios da PNSPDS? De que forma?",
+    "Sim: eficiência na prevenção e na redução de riscos em situações de emergência e desastres que afetam a vida, o patrimônio e o meio ambiente."
+   ]
+  ]
+ },
+ {
+  "nome": "Criminalística",
+  "total": 248,
+  "cards": [
+   [
+    "Como se classificam os locais de crime quanto ao ambiente?",
+    "Interno (área fechada, como casa ou sala), externo (área aberta, como rua ou mata) e misto (envolve ambiente interno e externo ao mesmo tempo)."
+   ],
+   [
+    "O que faz o sistema AFIS na identificação papiloscópica?",
+    "Compara automaticamente a impressão com o banco de dados e apresenta uma lista de candidatos mais prováveis."
+   ],
+   [
+    "O que é a etapa de processamento na cadeia de custódia?",
+    "O exame pericial em si: manipulação do vestígio pela metodologia adequada, com resultado formalizado em laudo produzido por perito."
+   ],
+   [
+    "Que requisitos o recipiente do vestígio deve cumprir segundo o CPP?",
+    "Individualizar o vestígio, preservar suas características, impedir contaminação e vazamento, ter resistência adequada e espaço para registro do conteúdo."
+   ],
+   [
+    "O que é autofalsificação de assinatura?",
+    "É quando o próprio titular lança a assinatura de forma deliberadamente deformada, para depois negar sua autoria. O perito costuma encontrar, mesmo assim, elementos genéticos do seu punho."
+   ],
+   [
+    "Que peças das armas semiautomáticas deixam marcas no estojo ao retirá-lo da câmara e lançá-lo para fora?",
+    "O extrator, que prende a borda do estojo para retirá-lo, e o ejetor, que o golpeia para lançá-lo fora da arma."
+   ],
+   [
+    "Pela classificação doutrinária quanto ao funcionamento, o revólver é arma semiautomática?",
+    "Não. O revólver é classificado como arma de repetição, porque o giro do tambor decorre da ação do atirador sobre o cão ou o gatilho, e não da energia do disparo."
+   ],
+   [
+    "Por que a perícia evita confiar apenas em MD5 ou SHA-1 para provar integridade?",
+    "Porque já houve colisões demonstradas nesses algoritmos. Prefere-se SHA-256 ou o registro de mais de um algoritmo ao mesmo tempo."
+   ],
+   [
+    "Por que o resultado negativo no exame de resíduos não afasta que a pessoa tenha atirado?",
+    "Porque os resíduos se perdem com lavagem, atrito e passagem do tempo, e podem não ter se depositado por uso de luvas ou por tipo de munição."
+   ],
+   [
+    "Como funciona o método das coordenadas retangulares no croqui?",
+    "Mede-se a distância perpendicular do vestígio a duas linhas de referência fixas que formam ângulo reto, como duas paredes."
+   ]
+  ]
+ },
+ {
+  "nome": "Microeconomia",
+  "total": 247,
+  "cards": [
+   [
+    "Que propriedade das curvas de indiferença decorre da monotonicidade (não saciedade) das preferências?",
+    "Inclinação negativa: para manter a satisfação, mais de um bem exige menos do outro. Além disso, curvas mais afastadas da origem representam maior satisfação."
+   ],
+   [
+    "Quais condições a firma precisa reunir para discriminar preços?",
+    "Poder de mercado, capacidade de separar ou identificar consumidores com disposições a pagar diferentes e meios de impedir a revenda (arbitragem) entre eles."
+   ],
+   [
+    "No modelo de Cournot com firmas idênticas, o que ocorre com o preço quando o número de firmas aumenta?",
+    "Cai e se aproxima do custo marginal, como na concorrência perfeita. Com uma firma, o resultado coincide com o monopólio."
+   ],
+   [
+    "Qual é a TMS de x por y na utilidade U = x²y, na cesta (4, 6)?",
+    "3. A TMS é UMgx/UMgy = 2xy/x² = 2y/x = 12/4."
+   ],
+   [
+    "Com U = mín(x, 2y), renda 100 e preços px = 2 e py = 6, qual é a cesta ótima?",
+    "x = 20 e y = 10. No ótimo x = 2y, e a restrição 2(2y) + 6y = 100 dá y = 10."
+   ],
+   [
+    "Com Qd = 100 - P, o preço cai de 40 para 30. Quanto aumenta o excedente do consumidor?",
+    "650. É o trapézio entre os preços: 10 x (60 + 70)/2, somando o ganho nas unidades antigas e nas novas."
+   ],
+   [
+    "O custo marginal é CMg = 6Q + 4 e o custo fixo é 50. Qual o custo total e o custo médio para Q = 10?",
+    "CT = 50 + 4Q + 3Q², integrando o CMg e somando o fixo. Para Q = 10, CT = 390 e CMe = 39."
+   ],
+   [
+    "Mercado A: quatro firmas com 25% cada. Mercado B: 70%, 10%, 10% e 10%. Ambos têm CR4 = 100%. O HHI distingue os dois?",
+    "Sim. A tem HHI 2.500 e B, 5.200. A razão de concentração só soma as maiores participações; o HHI pondera pelo tamanho e destaca a firma dominante."
+   ],
+   [
+    "O que torna a oferta de longo prazo de uma indústria negativamente inclinada?",
+    "Economias externas: a expansão da indústria barateia insumos ou serviços para todas as firmas, deslocando seus custos para baixo. O preço de longo prazo cai com a quantidade."
+   ],
+   [
+    "O que diz a teoria do segundo ótimo (Lipsey e Lancaster)?",
+    "Se uma condição de eficiência não pode ser satisfeita, cumprir as demais não garante mais bem-estar. Eliminar só parte das distorções pode piorar o resultado."
+   ]
+  ]
+ },
+ {
+  "nome": "Governança e Gestão de Riscos",
+  "total": 247,
+  "cards": [
+   [
+    "O que significa compliance em uma organização?",
+    "Estar em conformidade com leis, regulamentos, normas internas e padrões éticos aplicáveis à atividade, e o conjunto de ações que asseguram e demonstram essa conformidade."
+   ],
+   [
+    "Na visão moderna de gestão de riscos (ISO 31000), o efeito do risco é sempre negativo?",
+    "Não. Efeito é um desvio em relação ao esperado e pode ser positivo, negativo ou ambos, criando ou resultando em oportunidades e ameaças."
+   ],
+   [
+    "Qual a finalidade de um canal de denúncias e que garantias o tornam eficaz?",
+    "Receber relatos de irregularidades de empregados e terceiros. É eficaz quando assegura confidencialidade, admite anonimato e protege o denunciante de boa-fé contra retaliação."
+   ],
+   [
+    "Um órgão instala sprinklers no arquivo central. Que resposta ao risco de incêndio adotou e sobre qual dimensão atua?",
+    "Reduzir (mitigar), atuando principalmente no impacto, pois limita o dano caso o incêndio ocorra."
+   ],
+   [
+    "Quantos princípios a ISO 31000:2018 lista para a gestão de riscos?",
+    "Oito: integrada, estruturada e abrangente, personalizada, inclusiva, dinâmica, melhor informação disponível, fatores humanos e culturais, e melhoria contínua."
+   ],
+   [
+    "Quais são os cinco componentes do COSO ERM 2017?",
+    "Governança e cultura; estratégia e definição de objetivos; desempenho (performance); análise e revisão; informação, comunicação e divulgação."
+   ],
+   [
+    "Quantos princípios orientam o Modelo das Três Linhas de 2020?",
+    "Seis: governança; papéis do órgão de governança; gestão e papéis de primeira e segunda linha; papéis da terceira linha; independência da terceira linha; criação e proteção de valor."
+   ],
+   [
+    "De quais sanções o acordo de leniência da Lei 12.846/2013 isenta a pessoa jurídica?",
+    "Da publicação extraordinária da decisão condenatória e da proibição de receber incentivos, subsídios, doações ou empréstimos públicos. Além disso, reduz a multa."
+   ],
+   [
+    "Qual o prazo para a comissão concluir o processo administrativo da Lei 12.846/2013?",
+    "180 dias, contados da publicação do ato que a instituir, prorrogável mediante ato fundamentado da autoridade instauradora."
+   ],
+   [
+    "Pela Lei 6.404/1976, quem elege e destitui os diretores da companhia?",
+    "O conselho de administração; se ele não existir, a assembleia-geral. Os diretores podem ser destituídos a qualquer tempo."
+   ]
+  ]
+ },
+ {
+  "nome": "Criminologia",
+  "total": 246,
+  "cards": [
+   [
+    "A Criminologia é um ramo auxiliar do Direito Penal?",
+    "Não. É ciência autônoma, com objeto, método e funções próprios. Relaciona-se com o Direito Penal e a Política Criminal, mas não se subordina a eles."
+   ],
+   [
+    "Qual é o método do Direito Penal e como ele se diferencia do método da Criminologia?",
+    "O Direito Penal usa método lógico-abstrato e dedutivo, partindo da norma para resolver casos. A Criminologia usa método empírico e indutivo, partindo da observação da realidade."
+   ],
+   [
+    "Qual era o centro de atenção da Escola Clássica: o crime ou o criminoso?",
+    "O crime, entendido como fato jurídico. O delinquente era visto como homem comum, igual aos demais, que fez mau uso de sua liberdade."
+   ],
+   [
+    "Qual autor da Escola Positiva foi influenciado pela fisionomia e pela frenologia?",
+    "Cesare Lombroso, cuja antropologia criminal buscou sinais físicos do criminoso nato, retomando a ideia de que a aparência revela a tendência criminosa."
+   ],
+   [
+    "Quais grupos de fatores do crime Enrico Ferri apontou?",
+    "Fatores antropológicos ou individuais, físicos, ligados ao ambiente natural como o clima, e sociais, como densidade populacional, economia e família."
+   ],
+   [
+    "Na teoria da associação diferencial de Sutherland, o que se aprende no convívio criminoso?",
+    "As técnicas para cometer o crime e também os motivos, impulsos, racionalizações e atitudes favoráveis à violação da lei."
+   ],
+   [
+    "Quais métodos de pesquisa marcaram a Escola de Chicago?",
+    "Pesquisa empírica de campo: observação participante, histórias de vida, entrevistas e mapeamento da criminalidade por áreas da cidade (inquéritos sociais)."
+   ],
+   [
+    "Qual a principal crítica ao labelling approach?",
+    "Não explica o desvio primário, isto é, por que a pessoa praticou o primeiro ato, e tende a esquecer a vítima ao concentrar tudo na reação social."
+   ],
+   [
+    "Quais são as três fases históricas do papel da vítima no sistema penal, na ordem?",
+    "Protagonismo (idade de ouro, com vingança privada), neutralização (o Estado assume o conflito) e redescobrimento da vítima, sobretudo após a Segunda Guerra Mundial."
+   ],
+   [
+    "Autor de agressão diz: ele mereceu, era um ladrão. Segundo Sykes e Matza, que técnica de neutralização é essa?",
+    "Negação da vítima: o autor admite o ato, mas apresenta a vítima como merecedora da agressão."
+   ]
+  ]
+ },
+ {
+  "nome": "Finanças Públicas",
+  "total": 246,
+  "cards": [
+   [
+    "O que diz o princípio do benefício na teoria da tributação?",
+    "Cada pessoa deve contribuir na proporção das vantagens que recebe dos bens e serviços públicos. A lógica se parece com a do preço de mercado."
+   ],
+   [
+    "O que são bens demeritórios, e como o governo costuma agir sobre eles?",
+    "São bens cujo consumo a sociedade considera indesejável, como o cigarro. O governo o desestimula com tributos, restrições ou proibição."
+   ],
+   [
+    "Na recessão, o governo aprova um pacote extra de obras. É estabilizador automático ou política discricionária?",
+    "Política fiscal discricionária, pois depende de uma decisão específica. O estabilizador automático age sozinho, pelas regras já existentes."
+   ],
+   [
+    "Um tributo é criado para reduzir a emissão de poluentes, e não para arrecadar. Que função do governo ele exerce?",
+    "Alocativa. Ele corrige uma externalidade negativa e muda o uso dos recursos na economia."
+   ],
+   [
+    "Como o efeito deslocamento (crowding out) enfraquece uma expansão dos gastos públicos?",
+    "O maior gasto eleva a taxa de juros, o que reduz o investimento privado. Parte do estímulo sobre a renda se perde."
+   ],
+   [
+    "Educação e saúde costumam ser chamadas de bens semipúblicos. O que as diferencia do bem público puro?",
+    "Elas admitem exclusão e têm algum grau de rivalidade, por isso também podem ser ofertadas pelo setor privado. O Estado atua por causa das externalidades positivas e do mérito social."
+   ],
+   [
+    "Quais são os três determinantes centrais da trajetória da razão dívida/PIB?",
+    "A taxa de juros da dívida, o crescimento do PIB e o resultado primário. Juros elevam a razão; crescimento e superávit primário a reduzem."
+   ],
+   [
+    "Como a franquia de um seguro reduz o risco moral?",
+    "Ela faz o segurado arcar com parte do prejuízo. Assim, ele mantém o incentivo para evitar o sinistro."
+   ],
+   [
+    "Qual é a justificativa econômica da regra de ouro, que reserva o endividamento para investimentos?",
+    "Equidade entre gerações. O investimento beneficia também os contribuintes futuros, que ajudam a pagar a dívida; já o gasto corrente beneficia só a geração atual."
+   ],
+   [
+    "O que é o efeito deslocamento (translação) de Peacock e Wiseman?",
+    "Em guerras e crises, a população aceita tributos mais altos. Passado o choque, gasto e tributação não voltam ao nível anterior, e o gasto público cresce em degraus."
+   ]
+  ]
+ },
+ {
+  "nome": "Auditoria Governamental",
+  "total": 238,
+  "cards": [
+   [
+    "Um Município aprova lei criando seu próprio Tribunal de Contas Municipal. Isso é válido?",
+    "Não. A Constituição veda a criação de tribunais, conselhos ou órgãos de contas municipais."
+   ],
+   [
+    "O TCU constata ilegalidade em contrato e o órgão não a corrige no prazo. O Tribunal pode sustar o contrato de imediato?",
+    "Não. Comunica ao Congresso Nacional, que adota a sustação e solicita ao Poder Executivo as medidas cabíveis."
+   ],
+   [
+    "Segundo a ISSAI 400, o que a auditoria de conformidade avalia?",
+    "Se determinado objeto está, em todos os aspectos relevantes, de acordo com os critérios aplicáveis, como leis, regulamentos, contratos e princípios de boa gestão."
+   ],
+   [
+    "O TCU recebe denúncia sobre um pagamento suspeito em contrato determinado. Qual instrumento é próprio para apurá-la?",
+    "A inspeção, voltada a esclarecer fatos específicos e apurar denúncias e representações."
+   ],
+   [
+    "O que é UAIG na IN SFC 3/2017?",
+    "Unidade de Auditoria Interna Governamental: unidade responsável por prestar serviços de auditoria interna no Poder Executivo federal."
+   ],
+   [
+    "O que caracteriza a evidência física na auditoria governamental?",
+    "É obtida por inspeção ou observação direta de pessoas, bens ou eventos, e costuma ser registrada em fotografias, vídeos ou memorandos de observação."
+   ],
+   [
+    "O que é benchmarking na análise de dados da auditoria operacional?",
+    "Comparar processos ou resultados do objeto com os de organizações semelhantes ou com as melhores práticas, para identificar lacunas de desempenho e oportunidades de melhoria."
+   ],
+   [
+    "Quando o questionário é a técnica mais adequada de coleta em auditoria operacional?",
+    "Quando é preciso obter informações padronizadas de muitos respondentes, inclusive dispersos geograficamente, a custo menor que entrevistas."
+   ],
+   [
+    "Qual é a finalidade da matriz de responsabilização?",
+    "Identificar os responsáveis por cada irregularidade e demonstrar conduta, nexo de causalidade e culpabilidade, fundamentando propostas de audiência ou citação."
+   ],
+   [
+    "Qual é a finalidade do plano de ação na auditoria operacional?",
+    "Transformar as recomendações em compromissos concretos e verificáveis, servindo de referência para acompanhar sua implementação."
+   ]
+  ]
+ },
+ {
+  "nome": "Redação Oficial",
+  "total": 237,
+  "cards": [
+   [
+    "Segundo o Manual de Redação da Presidência, o que é redação oficial?",
+    "É a maneira pela qual o Poder Público redige comunicações oficiais e atos normativos."
+   ],
+   [
+    "Qual forma de data segue o Manual: \"Brasília-DF, 02 de Fevereiro de 2018\" ou \"Brasília, 2 de fevereiro de 2018.\"?",
+    "\"Brasília, 2 de fevereiro de 2018.\" Sem sigla da UF, sem zero à esquerda, mês em minúscula e com ponto final."
+   ],
+   [
+    "Como deve ser escrita a frase do campo \"Assunto\" no ofício?",
+    "Com inicial maiúscula, sem verbos, de preferência com quatro a cinco palavras, toda em negrito e com ponto final."
+   ],
+   [
+    "Pelo Manual (2018), como fica o endereçamento para autoridade tratada por Vossa Excelência?",
+    "\"A Sua Excelência o Senhor\" ou \"A Sua Excelência a Senhora\", seguido de nome e cargo."
+   ],
+   [
+    "Que fórmulas de introdução o Manual manda evitar e o que prefere?",
+    "Evitar \"Tenho a honra de\", \"Tenho o prazer de\", \"Cumpre-me informar que\"; preferir a forma direta: Informo, Solicito, Comunico."
+   ],
+   [
+    "Qual a diferença entre \"à medida que\" e \"na medida em que\"?",
+    "\"À medida que\" é proporcional (à proporção que); \"na medida em que\" é causal (uma vez que). Evitam-se \"à medida em que\" e \"na medida que\"."
+   ],
+   [
+    "Ser conciso autoriza cortar passagens substanciais para reduzir o texto oficial?",
+    "Não. Concisão não é economia de pensamento: corta-se só palavras inúteis, redundâncias e passagens que nada acrescentam."
+   ],
+   [
+    "Pela LC 95/1998, uma lei pode tratar de vários objetos ou conter matéria estranha?",
+    "Não. Salvo as codificações, cada lei trata de um único objeto e não contém matéria estranha ou não vinculada por afinidade, pertinência ou conexão."
+   ],
+   [
+    "Na linguagem formal, \"posto que\" tem valor causal ou concessivo?",
+    "Concessivo, equivalente a \"embora\"; o uso causal é desaconselhado."
+   ],
+   [
+    "Segundo o Manual, o que é necessário para o e-mail ter valor documental, ser aceito como original?",
+    "Certificação digital que ateste a identidade do remetente nos parâmetros da ICP-Brasil (MP 2.200-2/2001)."
+   ]
+  ]
+ },
+ {
+  "nome": "Lei Maria da Penha - Lei nº 11.340 de 2006",
+  "total": 201,
+  "cards": [
+   [
+    "O juiz precisa ouvir as partes e o Ministério Público antes de conceder medida protetiva de urgência?",
+    "Não. A medida pode ser concedida de imediato, sem audiência das partes nem manifestação do MP, que deve ser prontamente comunicado."
+   ],
+   [
+    "Nos casos de violência doméstica contra a mulher, o juiz pode aplicar pena de cesta básica?",
+    "Não. A lei veda penas de cesta básica ou outras de prestação pecuniária e a substituição que implique pagamento isolado de multa."
+   ],
+   [
+    "O princípio da insignificância se aplica a crimes e contravenções contra a mulher no âmbito das relações domésticas?",
+    "Não. A Súmula 589 do STJ afasta sua aplicação nesses casos."
+   ],
+   [
+    "Cabe transação penal ou suspensão condicional do processo em delito sujeito ao rito da Lei Maria da Penha?",
+    "Não. A Lei 9.099/1995 não se aplica a esses crimes, e a Súmula 536 do STJ afasta os dois institutos."
+   ],
+   [
+    "Preso em flagrante por descumprir medida protetiva de urgência, o agressor pode receber fiança do delegado?",
+    "Não. Nesse caso, apenas a autoridade judicial pode conceder fiança."
+   ],
+   [
+    "A vítima de lesão corporal doméstica quer se retratar. Cabe a audiência de retratação do art. 16 da Lei Maria da Penha?",
+    "Não. O art. 16 vale para ações públicas condicionadas, e a lesão corporal doméstica é de ação pública incondicionada."
+   ],
+   [
+    "A falta de registro de boletim de ocorrência impede a concessão de medida protetiva de urgência?",
+    "Não. A medida é concedida independentemente do registro de boletim de ocorrência."
+   ],
+   [
+    "A ofendida pode entregar ao agressor intimação ou notificação do processo?",
+    "Não. A Lei Maria da Penha proíbe que ela entregue intimação ou notificação ao agressor."
+   ],
+   [
+    "O que o Ministério Público pode requisitar nos casos de violência doméstica contra a mulher?",
+    "O MP pode requisitar força policial e serviços públicos de saúde, educação, assistência social e segurança, entre outros."
+   ],
+   [
+    "Por quanto tempo, no máximo, o juiz pode conceder auxílio-aluguel à ofendida em situação de vulnerabilidade?",
+    "Por período não superior a seis meses."
+   ]
+  ]
+ }
+]
